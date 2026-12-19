@@ -1,0 +1,952 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf8ef">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="开饭啦">
+<title>开饭啦 · 我的家常菜谱</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Crect width='80' height='80' rx='20' fill='%23faefd6'/%3E%3Cpath d='M12 36H68Q63 66 40 66Q17 66 12 36' fill='%231a553d'/%3E%3Cpath d='M27 29q-6-6 0-13M40 26q-6-6 0-14M53 29q-6-6 0-13' stroke='%23ce5429' fill='none' stroke-width='5'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#192f26;--green:#184e39;--faint:#6a7063;--red:#ae4627;--cream:#faf8ef;--paper:#fffef9;--rule:#e1e0d1;--sage:#e8efdf;--accent:var(--green);--light:var(--sage);--safe:env(safe-area-inset-bottom,0px);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--cream);-webkit-text-size-adjust:100%}
+*{box-sizing:border-box}body,h1,h2,h3,p,ul{margin:0}body{overflow-wrap:anywhere;min-height:100dvh}button,input,textarea{font:inherit;color:inherit}button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation;cursor:pointer;text-decoration:none;background:none;border:0;padding:0;color:inherit;text-align:inherit}
+button:active,a:active{opacity:.72}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #c78543;outline-offset:3px}svg{display:block;flex:none}
+.ic{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wrap{width:min(100% - 40px,960px);margin:auto}
+header{border-bottom:1px solid var(--rule);padding-top:env(safe-area-inset-top,0px)}
+.head,.row,.brand,.flex,.tag,.cta,.iconlink,.aux,.tool,.stepnav,.duo,.more,.mark,.tab,.line{display:flex;align-items:center}
+.head,.row,.line{justify-content:space-between;gap:10px}.head{height:73px}
+.serif,.brand,h1{font-family:"Songti SC",STSong,"Noto Serif CJK SC","Source Han Serif CN","SimSun",serif;font-weight:900}
+.brand{font-size:26px;letter-spacing:2px;gap:9px}.brand svg{width:42px}
+.iconlink,.mark{font-size:16px;color:var(--green);gap:7px;font-weight:600;min-height:44px}
+.hero{position:relative;padding:35px 0 33px;isolation:isolate}
+.kicker{display:flex;gap:12px;align-items:center;font-size:16px;font-weight:650;color:var(--red);letter-spacing:1px;line-height:1.5}
+.kicker:before{content:'';width:23px;height:2px;background:currentColor}
+.hero h1{font-size:clamp(46px,5vw,60px);line-height:1.2;letter-spacing:.05em;margin:10px 0 19px;max-width:66%}
+.motif{position:absolute;width:min(33%,295px);height:94%;top:4%;right:1%;z-index:-1}
+.flex{gap:21px;flex-wrap:wrap}.tag{gap:6px;font-size:17px;font-weight:560;color:#445648;white-space:nowrap}.tag .ic{color:#62775c}.tag:last-child .ic{color:var(--red)}
+.home{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:28px;align-items:start;padding-bottom:38px}
+.sheet{background:var(--paper);border:1px solid var(--rule);border-radius:22px;padding:22px 25px;box-shadow:0 4px 14px #5a3b0c04}
+.sheet .row>span,.count{font-size:15px;font-weight:550;color:var(--faint)}
+h2{font-size:22px;line-height:1.4}.dishes h2:before,.miniTitle:before{content:'';width:5px;height:.88em;background:#cf6438;display:inline-block;border-radius:4px;margin-right:9px;vertical-align:-.03em}
+.dish{display:flex;align-items:center;gap:16px;min-height:120px;padding:11px 0}.dish+.dish,.tool+.tool,.line+.line,.check+.check{border-top:1px solid var(--rule)}.dish:last-child{padding-bottom:0}.dish>svg:first-child{width:109px;flex:none}
+.dish strong{font-size:clamp(21px,2.1vw,26px);letter-spacing:.018em;line-height:1.36}
+.dish span{font-size:16px;line-height:1.55;display:block;margin-top:6px;color:var(--faint)}
+.arr{margin-left:auto;width:20px;height:20px;color:#60765c}
+.tools{display:flex;flex-direction:column}.tool{gap:12px;min-height:61px;font-size:19px;font-weight:600}.tool .ic:first-child{color:#48684e}
+.cta,.aux{justify-content:center;gap:10px;background:var(--green);color:white;border-radius:16px;min-height:62px;font-size:21px;font-weight:650;padding:10px 15px;line-height:1.35;text-align:center}
+.cta small{font-size:14px;color:#d1e5cd;display:block;font-weight:400;margin-top:2px}
+.main-cta{margin:17px 0 4px}.mark{justify-content:center;margin:7px auto 0;color:#51664f}.aux{background:var(--sage);color:var(--green);font-size:18px}
+.panel{max-width:690px;margin:0 auto;padding:27px 0 48px}.panel h1{font-size:clamp(32px,5vw,44px);margin:8px 0 18px;line-height:1.32}
+.panel .desc,.desc{color:var(--faint);font-size:16px;line-height:1.65}.panel .sheet{margin-top:17px}.line{font-size:20px;padding:16px 0;line-height:1.4}.line b{color:var(--accent);white-space:nowrap}
+.line time{color:var(--faint);font-size:16px}.line .ic{margin-left:0}.rest{margin:24px auto 0}
+.check{min-height:60px;gap:12px;cursor:pointer;display:flex;align-items:center;font-size:20px;line-height:1.35}.check input{width:24px;height:24px;margin:0;accent-color:var(--green);flex:none}.check b{font-size:19px;color:var(--green);text-align:right;margin-left:auto}.check input:checked+span{color:#6e806f;text-decoration:line-through}
+.small{color:var(--green);font-size:16px;min-height:40px;font-weight:600;display:inline-flex;align-items:center;gap:4px}.notice{padding:15px 18px;background:var(--light);color:var(--accent);border-radius:14px;font-size:18px;line-height:1.6;margin-top:18px}
+.step{max-width:670px;display:flex;flex-direction:column;margin:auto;padding-top:24px;min-height:calc(100dvh - 76px)}.step .row{font-size:19px;color:var(--accent);font-weight:700}
+.progress{display:flex;gap:5px;margin:14px 0 22px}.progress i{background:var(--rule);height:5px;border-radius:3px;flex:1}.progress .passed{background:var(--accent)}
+.step h1{font:800 clamp(32px,5.6vw,43px)/1.26 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:-.025em;margin-bottom:19px}
+.duo{background:var(--light);border-radius:16px;color:var(--accent);padding:16px 0;gap:0}.duo span{flex:1 1 auto;display:flex;align-items:center;justify-content:center;gap:7px;font-size:clamp(19px,3.6vw,24px);font-weight:750;line-height:1.4;text-align:center;padding:0 9px}
+.duo span+span{border-left:1px solid color-mix(in srgb,currentColor 30%,transparent)}.duo .ic{width:1em;height:1em}
+.method{margin:20px 0 0}.method p,.method .line{font-size:clamp(25px,3vw,30px);line-height:1.6;letter-spacing:.005em}.method p+p{margin-top:14px}.method .line{padding:10px 0}.method .line:last-child{border-bottom:1px solid var(--rule)}
+.hint{background:var(--light);padding:16px 18px;border-radius:16px;font-size:clamp(20px,2.3vw,23px);line-height:1.55;margin:20px 0 0}.hint strong{color:var(--accent);display:block;margin-bottom:4px;font-size:.94em}
+.more{gap:8px;min-height:46px;font-size:17px;font-weight:630;color:var(--accent);margin-top:6px;align-self:start}.step-end{margin-top:auto;padding-top:22px;padding-bottom:calc(16px + var(--safe))}
+.stepnav{gap:10px}.stepnav>*{flex:1 1 0;min-height:61px}.stepnav .cta{flex-grow:1.6}.pre{margin-bottom:11px;font-size:16px;color:var(--faint);display:flex;align-items:center;gap:12px}.pre b{font-size:18px;color:var(--ink)}
+.tab{gap:6px;margin-top:17px;background:#e8ebdf;padding:5px;border-radius:14px}.tab>*{flex:1;text-align:center;font-weight:650;line-height:43px;border-radius:10px;color:#506251;font-size:17px}.tab .on{background:var(--paper);color:var(--green);box-shadow:0 2px 5px #0001}
+input[type=search],textarea{width:100%;border:1px solid #d4d6c5;border-radius:14px;background:var(--paper);padding:13px 14px;font-size:18px;line-height:1.5;margin-top:15px;display:block}
+.entry{display:block}.entry h2{margin:7px 0}.entry .desc{font-size:17px}.note{white-space:pre-wrap;background:var(--sage);padding:12px 14px;border-radius:12px;font-size:18px;line-height:1.6;margin-top:13px}
+dialog{width:min(92%,475px);border:1px solid var(--rule);background:var(--cream);padding:24px;color:var(--ink);border-radius:22px;box-shadow:0 20px 60px #102d2333}
+dialog::backdrop{background:#15372b66}dialog textarea{resize:vertical}dialog .desc{margin:10px 0 15px}dialog button{width:100%}dialog .stepnav{margin-top:17px}dialog .stepnav>*{min-height:52px;font-size:18px}
+#toast{background:#203f32;color:white;position:fixed;top:10%;left:50%;transform:translateX(-50%);border-radius:14px;box-shadow:0 4px 20px #0002;z-index:3;padding:14px 19px;font-size:17px;max-width:90%;width:max-content}#toast:empty{display:none}.warn{text-align:center;padding:9px;color:#943d1a;background:#ffedd8}
+@media(hover:hover){.dish:hover,.tool:hover,.iconlink:hover,.entry:hover,.small:hover{color:var(--red)}.cta:hover{background:#236346}.aux:hover{background:#dce9d6}}
+@media(max-width:800px){
+.wrap{width:min(100% - 36px,580px)}.head{height:62px}.brand{font-size:23px;gap:6px}.brand svg{width:36px}.iconlink{font-size:15px}
+.hero{padding:23px 1px 21px}.hero h1{font-size:clamp(38px,10.5vw,52px);margin:8px 0 14px;max-width:68%}
+.kicker{font-size:14px;gap:7px;letter-spacing:0}.kicker:before{width:16px}.motif{width:38%;right:-5px;top:-6%;height:89%}.hero .flex{gap:13px}.tag{font-size:15px;gap:4px}.tag .ic{width:17px}
+.home{display:block;padding-bottom:20px}.sheet{padding:16px;border-radius:19px}.dish{min-height:96px;gap:9px;padding:7px 0}.dish>svg:first-child{width:24%}.dish strong{font-size:clamp(20px,5.35vw,24px)}.dish span{font-size:clamp(14px,3.65vw,17px);margin-top:4px}.arr{width:17px}
+h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6px}.tools{padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px;background:none;box-shadow:none;border:none;margin-top:15px}
+.tool,.tool+.tool{border:1px solid var(--rule);border-radius:14px;background:#fffef9;min-height:54px;font-size:17px;justify-content:center;gap:9px}.tool .arr{display:none}
+.main-cta{grid-column:1/-1;margin:0;padding:8px 0 var(--safe)}.main-cta .cta{min-height:60px}.mark{grid-column:1/-1;margin:0 auto}.step{min-height:calc(100dvh - 64px);padding-top:18px}.progress{margin:12px 0 21px}.step .row{font-size:17px}
+.step-end{padding-bottom:calc(12px + var(--safe))}.line,.check{font-size:18px}.check b{font-size:17px}.panel h1{margin:6px 0 14px}.method .line{font-size:23px}.panel{padding:20px 0 35px}.hint{padding:14px 15px}.step h1{font-size:clamp(31px,8.25vw,39px)}.duo span{font-size:clamp(17px,4.9vw,23px);gap:5px;padding:0 5px}
+}
+@media(max-width:370px){.wrap{width:calc(100% - 26px)}.hero .flex{gap:9px}.tag{font-size:13px}.dish strong{font-size:18px}.dish span{font-size:13px}.dish .arr{width:13px}.sheet{padding:13px}.tools{padding:0}.tool{font-size:16px}.stepnav .cta{font-size:18px}.stepnav .aux{font-size:17px}.duo span{font-size:16px}.step h1{font-size:30px}.method p{font-size:23px}.hint{font-size:19px}}
+@media(max-width:800px) and (max-height:805px){
+ .hero{padding:16px 1px 14px}.hero h1{margin:5px 0 10px}
+ .dish{min-height:83px}.tools{margin-top:12px;gap:8px}.main-cta{grid-row:1;padding-top:0;padding-bottom:0}
+ .step h1{margin-bottom:14px}.progress{margin-bottom:16px}.method,.hint{margin-top:15px}.step-end{padding-top:16px}
+}
+@media(max-width:800px) and (max-height:680px){
+ .head{height:56px}.hero{padding-top:10px}.dish{min-height:74px}.dishes{padding:13px}.dish>svg:first-child{width:22%}.dish strong{font-size:19px}
+ .step{min-height:calc(100dvh - 58px)}.method p{line-height:1.48}.stepnav>*{min-height:52px}.hint{font-size:18px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap head"><a class="brand" href="#" aria-label="开饭啦，回到最新菜单">
+<svg viewBox="0 0 50 48" aria-hidden="true"><g fill="none" stroke="#b9542f" stroke-width="3" stroke-linecap="round"><path d="M15 14Q19 11 15 8Q13 6 15 3M25 12Q29 9 25 6Q23 4 25 2M35 14Q39 11 35 8Q33 6 35 3"/></g><path fill="#1b503d" d="M2 20H48Q45 37 32 40L33 45H17L18 40Q5 37 2 20Z"/><path d="M8 26Q13 34 20 35" stroke="#f4df9e" fill="none" stroke-width="2.3" stroke-linecap="round"/></svg>开饭啦</a><nav id="nav"></nav></div></header>
+<div id="warning" role="status"></div>
+<main class="wrap" id="app"></main>
+<dialog id="box" aria-label="记录操作"></dialog><div role="status" id="toast"></div>
+<noscript>请在支持 JavaScript 的浏览器中打开菜谱。</noscript>
+<script type="application/json" id="menus">
+[
+  {
+    "id": "2026-12-19-dinner",
+    "date": "2026-12-19",
+    "title": "两人晚餐",
+    "time": "45～55 分钟",
+    "flavor": "微辣",
+    "pan": "一个平底锅",
+    "summary": "两荤一素",
+    "planNote": "牛蛙用深碗带汁保温。再用约 15 分钟煎肉、炒青菜，三道菜一起上桌。",
+    "dishes": [
+      {
+        "name": "蒜香微辣焖牛蛙",
+        "detail": "3 只 · 带汁焖煮，先做保温",
+        "art": "stew",
+        "start": 13
+      },
+      {
+        "name": "照烧香煎松板肉",
+        "detail": "200 克 · 煎至金黄，小火收汁",
+        "art": "pork",
+        "start": 21
+      },
+      {
+        "name": "葱油清炒太湖菜",
+        "detail": "300 克 · 菜梗先下，最后快炒",
+        "art": "greens",
+        "start": 27
+      }
+    ],
+    "timings": [
+      [
+        "先备菜，调好两碗汁",
+        "12 分钟",
+        5
+      ],
+      [
+        "焖牛蛙，盛入深碗保温",
+        "20～24 分钟",
+        13
+      ],
+      [
+        "洗锅，煎松板肉",
+        "8～11 分钟",
+        21
+      ],
+      [
+        "洗锅，快炒太湖菜",
+        "6～7 分钟",
+        27
+      ]
+    ],
+    "shop": [
+      [
+        "主料与配菜",
+        [
+          [
+            "切块牛蛙",
+            "3 只"
+          ],
+          [
+            "松板肉片",
+            "200 克"
+          ],
+          [
+            "太湖菜",
+            "300 克"
+          ],
+          [
+            "小葱",
+            "25 克"
+          ],
+          [
+            "香菜",
+            "10 克"
+          ],
+          [
+            "蒜末",
+            "25 克"
+          ],
+          [
+            "小米辣",
+            "2～3 个薄圈"
+          ],
+          [
+            "生姜",
+            "4 片"
+          ]
+        ]
+      ],
+      [
+        "检查家里有没有",
+        [
+          [
+            "成品照烧汁",
+            "2 汤匙"
+          ],
+          [
+            "生抽",
+            "1.5 汤匙"
+          ],
+          [
+            "蚝油",
+            "1 汤匙"
+          ],
+          [
+            "料酒",
+            "1 汤匙"
+          ],
+          [
+            "白糖",
+            "半茶匙"
+          ],
+          [
+            "盐",
+            "1/4 茶匙"
+          ],
+          [
+            "食用油",
+            "50 毫升"
+          ],
+          [
+            "清水",
+            "210 毫升"
+          ]
+        ]
+      ]
+    ],
+    "shoppingNote": "剩下的 100 克松板肉密封冷冻，200 克太湖菜冷藏到明天。",
+    "sauces": [
+      9,
+      10
+    ],
+    "prep": 5,
+    "finish": 30,
+    "store": 31,
+    "steps": [
+      {
+        "id": 5,
+        "section": "开工前准备",
+        "title": "把锅和碗摆好",
+        "heat": "开火前",
+        "time": "用一个平底锅",
+        "tip": [
+          "先洗菜，再碰生肉",
+          "生牛蛙和猪肉分开冷藏。盛过生肉的碗和夹子，别直接拿来盛熟菜。"
+        ],
+        "text": [
+          "拿一只带盖平底锅，备好锅铲、量勺和食品温度计。",
+          "大碗调牛蛙汁，小碗调照烧汁。备一个深碗、两个菜盘，再拿两个盖子保温。"
+        ]
+      },
+      {
+        "id": 6,
+        "section": "开工前准备",
+        "title": "分开菜梗和菜叶",
+        "heat": "太湖菜",
+        "time": "300 克",
+        "tip": [
+          "分两堆沥干",
+          "一堆菜梗，一堆菜叶。菜梗更厚，等下先炒。"
+        ],
+        "text": [
+          "切掉根部，逐片掰开，把菜梗内侧的泥沙冲干净。",
+          "菜梗切成约 3 厘米的段，粗梗纵向切半。大叶撕成两半。"
+        ]
+      },
+      {
+        "id": 7,
+        "section": "开工前准备",
+        "title": "把葱分给三道菜",
+        "heat": "小葱 25 克",
+        "time": "香菜 10 克",
+        "tip": [
+          "洗净沥干再分装",
+          "葱段、香菜切成 2 厘米长。给太湖菜的葱白和葱绿分开放。"
+        ],
+        "rows": [
+          [
+            "牛蛙用葱花",
+            "10 克"
+          ],
+          [
+            "松板肉用葱花",
+            "5 克"
+          ],
+          [
+            "太湖菜用葱段",
+            "10 克"
+          ],
+          [
+            "牛蛙用香菜",
+            "10 克"
+          ]
+        ]
+      },
+      {
+        "id": 8,
+        "section": "开工前准备",
+        "title": "挑出微辣的分量",
+        "heat": "牛蛙用料",
+        "time": "先分开装",
+        "tip": [
+          "只放几圈就够了",
+          "怕辣先用 2 圈。等加了汤汁再放，别和蒜末一起下油锅。"
+        ],
+        "text": [
+          "取蒜末 25 克，生姜切 4 片，放在一起。",
+          "小米辣挑出 2～3 个薄圈，去掉籽和白筋，单独放在小碟里。"
+        ]
+      },
+      {
+        "id": 9,
+        "section": "开工前准备",
+        "title": "调一大碗牛蛙汁",
+        "heat": "大碗",
+        "time": "搅到糖化开",
+        "tip": [
+          "放在灶台旁",
+          "用勺子刮一刮碗底，把蚝油搅散。这碗汁里已经有咸味，不再加盐。"
+        ],
+        "rows": [
+          [
+            "生抽",
+            "1.5 汤匙"
+          ],
+          [
+            "蚝油",
+            "1 汤匙"
+          ],
+          [
+            "料酒",
+            "1 汤匙"
+          ],
+          [
+            "白糖",
+            "半茶匙"
+          ],
+          [
+            "清水",
+            "180 毫升"
+          ]
+        ],
+        "more": [
+          "回到牛蛙加汁这一步",
+          15
+        ]
+      },
+      {
+        "id": 10,
+        "section": "开工前准备",
+        "title": "调一小碗照烧汁",
+        "heat": "小碗",
+        "time": "松板肉用",
+        "tip": [
+          "搅匀，留到最后挂汁",
+          "这碗只用来裹熟肉。松板肉不用提前腌，酱汁放得太早容易焦。"
+        ],
+        "rows": [
+          [
+            "成品照烧汁",
+            "2 汤匙"
+          ],
+          [
+            "清水",
+            "1 汤匙"
+          ]
+        ],
+        "more": [
+          "回到松板肉挂汁这一步",
+          24
+        ]
+      },
+      {
+        "id": 11,
+        "section": "开工前准备",
+        "title": "分好松板肉",
+        "heat": "取 200 克",
+        "time": "厚约 5 毫米",
+        "tip": [
+          "松板肉不用腌",
+          "松板肉也叫猪颈肉，本身有油花。下锅时只用 1 茶匙油。"
+        ],
+        "text": [
+          "摊开肉片，用厨房纸吸干表面水分。厚片煎时要多留点时间。",
+          "装碗盖好，放回冰箱冷藏。等牛蛙出锅再取出。"
+        ]
+      },
+      {
+        "id": 12,
+        "section": "开工前准备",
+        "title": "沥干牛蛙块",
+        "heat": "已宰切",
+        "time": "3 只",
+        "tip": [
+          "开火前看一眼",
+          "姜蒜、小米辣、大碗牛蛙汁和锅盖都放在手边。"
+        ],
+        "text": [
+          "倒掉包装里的积液，用厨房纸吸去蛙块表面的水。把厚实的后腿块挑到一边。",
+          "蛙块不用腌。洗净双手，清理刀板和台面。"
+        ]
+      },
+      {
+        "id": 13,
+        "section": "蒜香微辣焖牛蛙",
+        "title": "先炒香姜蒜",
+        "heat": "中火",
+        "time": "约 20 秒",
+        "tip": [
+          "闻到蒜香就下牛蛙",
+          "蒜末边缘刚泛黄就可以了。颜色变深得太快，先调小火。"
+        ],
+        "text": [
+          "平底锅里倒 2 汤匙油，转动锅身，让油铺开。",
+          "油开始流动、还没冒烟时，下姜片 4 片、蒜末 25 克，不停翻动。"
+        ]
+      },
+      {
+        "id": 14,
+        "section": "蒜香微辣焖牛蛙",
+        "title": "把牛蛙炒匀",
+        "heat": "中大火",
+        "time": "约 3 分钟",
+        "tip": [
+          "表面变白后还要焖",
+          "把碰过生蛙的夹子放到水槽边，出锅另用干净餐具。"
+        ],
+        "text": [
+          "先用夹子把厚的后腿块放进锅，再放其余蛙块。贴近锅面轻放，防止溅油。",
+          "从锅底往上翻，让每块都沾上姜蒜和油。"
+        ]
+      },
+      {
+        "id": 15,
+        "section": "蒜香微辣焖牛蛙",
+        "title": "倒入牛蛙汁",
+        "heat": "大火",
+        "time": "煮到整锅冒泡",
+        "tip": [
+          "现在还不计时",
+          "等锅中央也连续冒泡，盖上锅盖，调小火再计时。"
+        ],
+        "text": [
+          "大碗里的汁再搅几下，沿锅边慢慢倒完。",
+          "放入去籽的小米辣 2～3 圈。翻动蛙块，让厚的后腿块浸在汤汁里。"
+        ],
+        "more": [
+          "查看大碗牛蛙汁配比",
+          9
+        ]
+      },
+      {
+        "id": 16,
+        "section": "蒜香微辣焖牛蛙",
+        "title": "盖上锅盖焖牛蛙",
+        "heat": "中小火",
+        "time": "12～15 分钟",
+        "tip": [
+          "同时做",
+          "在灶边洗净生肉用具，摆好碗筷。第 12 分钟测温。"
+        ],
+        "text": [
+          "盖上锅盖，让汤汁一直轻轻冒泡。焖到第 5 分钟、第 10 分钟时各翻一次。",
+          "如果汤快干了，补 2 汤匙热水，再盖好。"
+        ]
+      },
+      {
+        "id": 17,
+        "section": "蒜香微辣焖牛蛙",
+        "title": "测最厚的蛙腿",
+        "heat": "保持微沸",
+        "time": "75°C 至少 30 秒",
+        "tip": [
+          "没有温度计时",
+          "切开厚块，骨边也要滚烫，肉不透明、无血水。拿不准就继续煮，测温更可靠。"
+        ],
+        "text": [
+          "选几块厚蛙腿。探针避开骨头，插到肉的中心。",
+          "达到 75°C 后至少保持 30 秒。不够热就继续焖，再测。"
+        ],
+        "more": [
+          "深圳市市场监管局 · 食用蛙提醒",
+          "https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/kpxt/content/post_7831094.html"
+        ]
+      },
+      {
+        "id": 18,
+        "section": "蒜香微辣焖牛蛙",
+        "title": "留一点汤汁拌饭",
+        "heat": "中大火",
+        "time": "约 1～2 分钟",
+        "tip": [
+          "汤汁已经不多时",
+          "可以直接关火。别等汁全干了才出锅，蒜末容易粘底。"
+        ],
+        "text": [
+          "确认牛蛙熟透后，揭盖翻动，让多余的水分蒸发。",
+          "汤汁能薄薄挂在蛙块上，锅底还留几勺汁时就关火。"
+        ]
+      },
+      {
+        "id": 19,
+        "section": "蒜香微辣焖牛蛙",
+        "title": "牛蛙盛进深碗",
+        "heat": "关火",
+        "time": "盖好保温",
+        "tip": [
+          "第一道菜完成",
+          "深碗能留住热汤。接下来煎松板肉，最后炒太湖菜。"
+        ],
+        "text": [
+          "用干净的锅铲盛出牛蛙，浇上锅里的汤汁。",
+          "撒葱花 10 克、香菜 10 克，盖好保温。"
+        ]
+      },
+      {
+        "id": 20,
+        "section": "蒜香微辣焖牛蛙",
+        "title": "洗掉锅里的辣味",
+        "heat": "关火",
+        "time": "约 2 分钟",
+        "tip": [
+          "下锅前再看一次",
+          "肉片表面如果又渗出水，用厨房纸吸干，煎的时候少溅油。"
+        ],
+        "text": [
+          "锅稍凉后，用温水洗掉姜蒜、辣椒和残汁，擦干锅底和锅身。",
+          "从冰箱取出松板肉 200 克，拿好小碗照烧汁。"
+        ]
+      },
+      {
+        "id": 21,
+        "section": "照烧香煎松板肉",
+        "title": "先煎第一面",
+        "heat": "中火",
+        "time": "约 2～3 分钟",
+        "tip": [
+          "看肉片的边缘",
+          "肉边变白，夹起一角看见金黄色就翻面。锅小就分批煎，别叠放。"
+        ],
+        "text": [
+          "锅里加 1 茶匙油。油热到轻轻晃锅就能流动时，摊开 200 克松板肉。",
+          "先别急着翻，等底面变金黄。"
+        ]
+      },
+      {
+        "id": 22,
+        "section": "照烧香煎松板肉",
+        "title": "翻面煎到金黄",
+        "heat": "中火",
+        "time": "再煎 2～3 分钟",
+        "tip": [
+          "先别放照烧汁",
+          "酱汁里有糖，等肉煎熟再倒。油太多时，用勺子舀走多余的油。"
+        ],
+        "text": [
+          "把每片肉翻到另一面。用锅铲轻压卷起的边缘，让肉片贴住锅底。",
+          "两面都出现浅金色的焦边时，转中小火。"
+        ]
+      },
+      {
+        "id": 23,
+        "section": "照烧香煎松板肉",
+        "title": "检查最厚的肉片",
+        "heat": "中小火",
+        "time": "75°C 至少 30 秒",
+        "tip": [
+          "肉片太薄，没法测温时",
+          "切开最厚的一片，检查中心是否滚烫、肉汁清澈、没有血水。"
+        ],
+        "text": [
+          "清洁探针。从肉片侧面插到最厚处的中心，避开锅底。",
+          "到 75°C 后保持 30 秒。还没达标就继续煎，再测。"
+        ],
+        "more": [
+          "香港食物安全中心 · 烹煮及翻热",
+          "https://www.cfs.gov.hk/tc_chi/trade_zone/safe_kitchen/Cooking_and_reheating.html"
+        ]
+      },
+      {
+        "id": 24,
+        "section": "照烧香煎松板肉",
+        "title": "小火裹上照烧汁",
+        "heat": "小火",
+        "time": "30～60 秒",
+        "tip": [
+          "汁能挂住就关火",
+          "如果酱汁一下子变得很稠，立刻关火，借余温翻匀。"
+        ],
+        "text": [
+          "小碗里是照烧汁 2 汤匙和水 1 汤匙。搅匀后倒进锅里。",
+          "用干净的夹子来回翻面，让两面都裹上亮亮的汁。"
+        ],
+        "more": [
+          "查看小碗照烧汁配比",
+          10
+        ]
+      },
+      {
+        "id": 25,
+        "section": "照烧香煎松板肉",
+        "title": "松板肉装盘",
+        "heat": "关火",
+        "time": "静置至少 3 分钟",
+        "tip": [
+          "同时做",
+          "让肉静置，趁这几分钟清理锅底，接着炒太湖菜。"
+        ],
+        "text": [
+          "把松板肉盛进干净盘子，浇上锅里剩下的照烧汁，撒葱花 5 克。",
+          "盖好保温，马上准备炒菜。"
+        ]
+      },
+      {
+        "id": 26,
+        "section": "照烧香煎松板肉",
+        "title": "洗净甜酱汁",
+        "heat": "关火",
+        "time": "约 2 分钟",
+        "tip": [
+          "最后一道菜要快炒",
+          "手边放好 1/4 茶匙盐，再备 1 汤匙清水，锅干时用。"
+        ],
+        "text": [
+          "等锅稍凉，倒一点温水，泡软粘在锅底的照烧汁。",
+          "用软海绵洗净，擦干。把菜梗、菜叶和葱段摆好。"
+        ]
+      },
+      {
+        "id": 27,
+        "section": "葱油清炒太湖菜",
+        "title": "葱白煸出香味",
+        "heat": "中小火",
+        "time": "约 20 秒",
+        "tip": [
+          "葱绿先留着",
+          "葱白刚开始变软就放菜梗，别等葱白发黑。"
+        ],
+        "text": [
+          "锅中倒 1 汤匙油，放入给太湖菜留的葱白段。",
+          "用锅铲拨动，看到葱白周围冒出细小气泡，闻到葱香。"
+        ]
+      },
+      {
+        "id": 28,
+        "section": "葱油清炒太湖菜",
+        "title": "厚菜梗先下锅",
+        "heat": "中大火",
+        "time": "约 1 分钟",
+        "tip": [
+          "如果锅底发干",
+          "沿锅边加 1 汤匙清水。已经有菜汁就不用再加。"
+        ],
+        "text": [
+          "先把太湖菜的梗全部倒进锅里，叶子留到下一步。",
+          "从锅底往上翻，让每根菜梗都沾到葱油，炒到边缘略微透亮。"
+        ]
+      },
+      {
+        "id": 29,
+        "section": "葱油清炒太湖菜",
+        "title": "加入菜叶快炒",
+        "heat": "中大火",
+        "time": "约 2 分钟",
+        "tip": [
+          "检查最厚的菜梗",
+          "锅铲能轻松压弯菜梗就好。还硬的话，再翻炒 30 秒。"
+        ],
+        "text": [
+          "把剩下的菜叶放进去。用锅铲托起底下的菜梗，翻到菜叶上面。",
+          "反复翻炒，直到叶子变软，颜色鲜绿。"
+        ]
+      },
+      {
+        "id": 30,
+        "section": "葱油清炒太湖菜",
+        "title": "撒盐，马上出锅",
+        "heat": "中大火",
+        "time": "约 30 秒",
+        "tip": [
+          "现在开饭",
+          "揭开牛蛙和松板肉的盖子，三道菜一起上桌。青菜趁热吃。"
+        ],
+        "text": [
+          "均匀撒入 1/4 茶匙盐，放入剩下的葱绿段，翻匀就关火。",
+          "立刻装盘，别把青菜留在热锅里。"
+        ]
+      },
+      {
+        "id": 31,
+        "section": "收尾和保存",
+        "title": "收好剩下的菜",
+        "heat": "关火后",
+        "time": "2 小时内冷藏",
+        "tip": [
+          "冰箱冷藏室不高于 4°C",
+          "生肉和熟菜分开存放。熟菜尽量明天吃，冷藏超过 3 天就丢弃。"
+        ],
+        "text": [
+          "确认炉火已关。需要留到明天的菜，用干净餐具分进小浅盒，盖好放进冰箱。",
+          "从出锅起算，尽快冷藏，不必等到完全凉透。"
+        ],
+        "more": [
+          "香港食物安全中心 · 处理剩余食物",
+          "https://www.cfs.gov.hk/sc_chi/consumer_zone/safefood_all/five_keys_apply_leftovers.html"
+        ]
+      },
+      {
+        "id": 32,
+        "section": "收尾和保存",
+        "title": "下顿只热要吃的量",
+        "heat": "彻底热透",
+        "time": "75°C 至少 30 秒",
+        "tip": [
+          "只复热一次",
+          "加热后就吃完。已经复热过的那份，不再放回冰箱。"
+        ],
+        "text": [
+          "把要吃的一份倒进平底锅。汁少就加 1 汤匙水，中火加盖焖热，中途翻动。",
+          "让汤汁滚开，最厚处中心达到 75°C 并保持至少 30 秒。"
+        ],
+        "more": [
+          "香港食物安全中心 · 烹煮及翻热",
+          "https://www.cfs.gov.hk/tc_chi/trade_zone/safe_kitchen/Cooking_and_reheating.html"
+        ]
+      }
+    ]
+  }
+]</script>
+<script>
+'use strict';
+const menus=JSON.parse(document.querySelector('#menus').textContent);
+const app=document.querySelector('#app'), nav=document.querySelector('#nav'), box=document.querySelector('#box');
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const symbols={
+ book:'M12 6Q7 2 2 5V20Q7 17 12 21Q17 17 22 20V5Q17 2 12 6V21',
+ back:'M20 12H4M11 5L4 12L11 19',next:'M4 12H20M13 5L20 12L13 19',go:'M9 5L16 12L9 19',
+ time:'M12 3a9 9 0 1 0 .01 0M12 7V12L16 14',list:'M9 6H21M9 12H21M9 18H21M3 6h1M3 12h1M3 18h1',
+ shop:'M2 9H22L19 20H5ZM7 9L11 3M17 9L13 3M10 13v3M14 13v3',
+ pan:'M2 11H16Q15 19 9 19Q3 19 2 11M16 11L22 8M6 7L7 4M10 7L11 4',
+ chili:'M5 6Q11 6 13 13Q16 19 22 18Q15 23 7 16Q2 12 5 6M5 6Q9 4 5 2M4 11Q9 11 10 8',
+ sauce:'M2 12H22Q20 19 12 19T2 12M9 21H15M6 9Q4 7 7 5M12 9L20 2M16 9L22 5',
+ save:'M3 7H21V11H3ZM4 11V20H20V11M9 7V4H15V7M10 15H14',
+ done:'M20 12V19Q20 21 18 21H5Q3 21 3 19V6Q3 4 5 4H14M8 11L12 15L22 4',
+ fire:'M11 2C11 8 5 9 5 15a7 7 0 1 0 14 0Q19 11 16 8L15 11Q15 6 11 2ZM10 21Q8 18 12 14Q16 18 14 21',
+ link:'M14 3H21V10M21 3L11 13M10 5H4V20H19V14',
+};
+function icon(n,cls=''){return '<svg class="ic '+cls+'" aria-hidden="true" viewBox="0 0 24 24"><path d="'+symbols[n]+'"/></svg>'}
+const arrow=icon('go','arr');
+const seq=n=>Array.from({length:n},(_,i)=>i);
+function picture(type){
+ const oval=(x,y,rx,ry,c,a=0)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+c+'" transform="rotate('+a+' '+x+' '+y+')"/>';
+ const rings=seq(13).map(j=>oval(33+(j*23)%56,27+(j*17)%30,3.6,1.9,j%3===0?'#256338':'#649744',30*j)+oval(34+(j*23)%56,27+(j*17)%30,1.5,.8,'#ced984',30*j)).join('');
+ let content=oval(62,69,45,11,'#e7e2ce')+oval(60,48,53,30,'#397362')+oval(60,44,54,30,'#f7f0d3')+oval(60,43,51,27,'#b2c4ae')+oval(60,44,48,25,'#fffcec');
+ if(type==='stew'){
+  content=oval(60,73,46,10,'#ebe4cf')+'<rect x="0" y="39" width="120" height="12" rx="5" fill="#214c42"/><path d="M7 40Q10 79 60 79T113 40" fill="#203f37"/><path d="M13 52Q47 80 107 54Q84 84 37 73" fill="#376754"/>'+oval(60,40,54,28,'#527d6d')+oval(60,39,49,24,'#173e32')+oval(60,39,46,22,'#ad4920');
+  for(let j=0;j<13;j++){
+   const x=31+(17*j)%56,y=23+Math.floor(j/4)*8;
+   content+='<g transform="translate('+x+' '+y+') rotate('+(j%4*39-44)+')"><path d="M-12 0Q-7-8 0-6T13-3Q14 5 5 8T-11 6Z" fill="#8b3919"/><path d="M-12-1Q-8-9-1-9T13-4Q11 5 3 4T-12-1" fill="'+(j%2?'#e9984d':'#f0b576')+'"/><path d="M-7-3Q-4-6 2-6" stroke="#ffe2a1" fill="none" stroke-width="2"/></g>';
+  }
+  content+=rings;
+  for(let j=0;j<7;j++){let x=24+(j*19)%72,y=29+(j*13)%27;content+=oval(x,y,6,3.3,'#d53517',j*70)+oval(x,y,3.7,1.4,'#ffb249',j*70)}
+ }else if(type==='pork'){
+  content+=oval(60,47,42,19,'#b46529');
+  for(let j=0;j<6;j++)content+='<g transform="translate('+(30+j*12)+' '+(38+j*1.7)+') rotate(32)"><rect x="-10" y="-21" width="23" height="42" rx="8" fill="#8a3412"/><rect x="-11" y="-22" width="21" height="39" rx="7" fill="'+(j%2?'#c75f21':'#d87932')+'"/><path d="M-6-19Q-10-14-7-4T-7 12" stroke="#f9b761" stroke-width="3" fill="none"/><path d="M-4-10L7-12M-5 1L6-2M-3 10L7 7" stroke="#963d18" stroke-linecap="round" stroke-width="2.6"/></g>';
+  content+=rings;
+  for(let j=0;j<16;j++)content+=oval(28+(j*23)%62,29+(j*17)%30,1.8,.9,'#fbe4aa',j*83);
+ }else if(type==='greens'){
+  for(let j=0;j<7;j++)content+='<g transform="translate(58 59) rotate('+([-68,55,24,-34,-12,68,6][j])+')"><path d="M0 3C-5 2-10-4-11-10C-24-10-18-24-15-26C-25-40-8-50-3-46C4-58 20-43 14-35C27-24 16-19 15-16Q14-4 0 3" fill="'+['#215e37','#6c982c','#276637','#46852e','#84a831','#487d35','#4f942c'][j]+'"/><path d="M0-3V-37M0-21L10-30M0-16L-10-23" stroke="#b8d76d" stroke-width="2" fill="none"/><path d="M-4-23Q-3-14-8-4T1 7Q12 5 5-6L2-25" fill="#d6e699"/></g>';
+  for(let j=0;j<9;j++)content+=oval(32+(j*17)%58,26+(j*13)%32,3,1.8,'#eee8ab',j*60)
+ }
+ return '<svg viewBox="0 0 120 90" aria-hidden="true">'+content+'</svg>';
+}
+const stillLife=`<svg class="motif" viewBox="0 0 290 184" aria-hidden="true">
+<defs><pattern id="cloth" width="25" height="25" patternUnits="userSpaceOnUse"><rect width="25" height="25" fill="#efe9cd"/><path d="M0 4H25M4 0V25" stroke="#96ae7b" stroke-opacity=".45" stroke-width="8"/></pattern></defs>
+<path d="M48 55L236 16L274 145L85 169Z" fill="#ddd5b8"/>
+<g transform="rotate(-12 153 90)"><rect x="56" y="35" width="206" height="116" rx="7" fill="url(#cloth)"/><path d="M65 37V150M254 38V150" stroke="#819962" opacity=".6" stroke-dasharray="3 4" stroke-width="2"/></g>
+<ellipse cx="133" cy="137" rx="68" ry="18" fill="#65734d" opacity=".22"/>
+<path d="M99 128H155V144Q129 154 99 144Z" fill="#144431"/>
+<path d="M49 77H203Q193 146 126 144Q58 139 49 77" fill="#275944"/>
+<path d="M56 87Q131 127 196 84Q168 126 131 125T56 87" fill="#427b56"/>
+<ellipse cx="126" cy="77" rx="78" ry="33" fill="#fff9d9" stroke="#38614b" stroke-width="4"/>
+<path d="M56 75Q53 59 69 54Q69 36 90 40Q93 25 110 29Q122 18 136 28Q155 20 163 37Q185 32 183 52Q197 54 194 75Q130 115 56 75" fill="#fffcf0"/>
+${seq(38).map(j=>'<path d="M'+(74+(j*31)%104)+' '+(44+(j*17)%39)+'q4 -2 7 0" stroke="'+(j%4?'#ecdfbe':'#ddc79e')+'" fill="none" stroke-width="3" stroke-linecap="round"/>').join('')}
+<path d="M140 66L266 5L271 11L142 70ZM145 73L278 24L281 31L146 77Z" fill="#93501f"/>
+<path d="M194 142C246 154 236 123 263 116Q240 172 192 153" fill="#d05328"/><path d="M203 147q-11 2-19-9" fill="none" stroke="#2e6c33" stroke-width="5" stroke-linecap="round"/>
+<g fill="#558339"><path d="M57 129Q-8 110 9 90Q34 81 57 129M57 129Q33 68 60 85Q72 94 57 129M59 131Q2 155 17 127Q25 116 59 131"/><path d="M60 132Q40 119 24 102" stroke="#aed072" stroke-width="3" fill="none"/></g>
+</svg>`;
+let m=menus[0],volatile=false,transient={},toastTimer;
+const prefix='one-pan-dinner:v1:';
+function errorSaving(){
+ volatile=true;document.querySelector('#warning').innerHTML='<div class="warn">浏览器无法保存数据。请先导出记录，关闭页面后新记录可能丢失。</div>';
+}
+function read(k,fallback){
+ if(volatile && k in transient)return transient[k]??fallback;
+ try{return JSON.parse(localStorage.getItem(prefix+k))??fallback}catch(e){errorSaving();return transient[k]??fallback}
+}
+function write(k,v){
+ transient[k]=v;
+ try{localStorage.setItem(prefix+k,JSON.stringify(v));return true}catch(e){errorSaving();return false}
+}
+function toast(text){clearTimeout(toastTimer);const e=document.querySelector('#toast');e.textContent=text;toastTimer=setTimeout(()=>e.textContent='',2700)}
+const pretty=d=>new Date(d+'T12:00:00').toLocaleDateString('zh-CN',{year:'numeric',month:'long',day:'numeric'});
+const href=(path='',menu=m)=>'#m/'+menu.id+(path?'/'+path:'');
+const navLink=(link,txt,ic)=>'<a class="iconlink" href="'+link+'">'+icon(ic)+txt+'</a>';
+const nextButton=(link,title)=>'<a class="cta" href="'+link+'">'+title+icon('next')+'</a>';
+const orderTitle=(meal)=>meal.dishes.map(d=>d.name).join('、');
+function mealHome(){
+ const st=read(m.id+':step',0),pending=m.steps.find(t=>t.id===st&&st>m.prep&&st<=m.finish);
+ const tools=[['shop','购物清单','shop'],['list','出餐顺序','plan'],['sauce','调味汁','sauces'],['save','剩菜保存',m.store]];
+ return `<section class="hero"><div class="kicker">${pretty(m.date)}</div><h1>${m.title}</h1>${stillLife}
+ <div class="flex"><span class="tag">${icon('time')}${m.time}</span><span class="tag">${icon('pan')}${m.pan}</span><span class="tag">${icon('chili')}${m.flavor}</span></div></section>
+ <div class="home"><section class="sheet dishes"><div class="row"><h2>这顿吃什么</h2><span>${m.summary}</span></div>
+ ${m.dishes.map(d=>`<a class="dish" href="${href(d.start)}">${picture(d.art)}<div><strong>${d.name}</strong><span>${d.detail}</span></div>${arrow}</a>`).join('')}</section>
+ <section class="sheet tools">${tools.filter(t=>t[2]&&(t[2]!=='sauces'||m.sauces.length)).map(([ic,t,path])=>`<a class="tool" href="${href(path)}">${icon(ic)}${t}${arrow}</a>`).join('')}
+ <div class="main-cta">${nextButton(href(pending?st:m.prep),pending?'<span>继续做饭<small>'+pending.title+'</small></span>':'从备菜开始')}</div>
+ <button class="mark" data-act="finish">${icon('done')}做完了，记一笔</button>
+ ${pending?'<a class="mark" href="'+href(m.prep)+'">从头开始</a>':''}</section></div>`;
+}
+function panel(title){return '<section class="panel"><div class="kicker">'+m.title+'</div><h1>'+title+'</h1>'}
+const startLink=()=>'<div class="rest">'+nextButton(href(m.prep),'从备菜开始')+'</div></section>';
+function shop(){
+ let checked=read(m.id+':checked',[]);
+ return panel('购物清单')+`<div class="row"><span class="desc" id="counter"></span><button class="small" data-act="uncheck">清空勾选</button></div>
+ ${m.shop.map(([title,list],a)=>`<div class="sheet"><h2 class="miniTitle">${title}</h2>${list.map(([name,amt],b)=>`<label class="check"><input type="checkbox" data-id="${a+'-'+b}" ${checked.includes(a+'-'+b)?'checked':''}><span>${name}</span><b>${amt}</b></label>`).join('')}</div>`).join('')}
+ <p class="notice">1 汤匙 = 15 毫升，1 茶匙 = 5 毫升。<br>${m.shoppingNote}</p>`+startLink()
+}
+function counter(){let e=document.querySelector('#counter');if(e)e.textContent='已备齐 '+app.querySelectorAll('input:checked').length+' / '+app.querySelectorAll('input[type=checkbox]').length+' 项'}
+function plan(){
+ return panel('单锅出餐顺序')+`<div class="desc">全程预估 ${m.time}，含两道菜之间清锅的时间。</div><div class="sheet">${m.timings.map(([name,len,id])=>`<a class="line" href="${href(id)}"><span>${name}</span><b>${len}</b>${arrow}</a>`).join('')}</div><p class="notice">${m.planNote||'先做耐放的菜，最后炒青菜。'}</p>`+startLink()
+}
+function rows(t){return t.rows.map(([key,val])=>`<div class="line"><span>${key}</span><b>${val}</b></div>`).join('')}
+function sauces(){
+ return panel('调味汁配比')+'<div class="desc">1 汤匙 = 15 毫升，1 茶匙 = 5 毫升。</div>'+m.sauces.map(id=>{let t=m.steps.find(k=>k.id===id);return '<div class="sheet"><h2 class="miniTitle">'+t.title+'</h2>'+rows(t)+'<p class="notice">'+t.tip[1]+'</p></div>'}).join('')+startLink()
+}
+function step(t,via){
+ const i=m.steps.indexOf(t),group=m.steps.filter(k=>k.section===t.section),pos=group.indexOf(t);
+ let prev=m.steps[i-1],next=m.steps[i+1],isEnd=t.id===m.finish;
+ if(!via&&t.id<=m.finish)write(m.id+':step',t.id);
+ const dish=m.dishes.find(d=>d.name===t.section);
+ const style=dish?.art==='stew'?'--accent:#a1401e;--light:#f9e6d7':dish?.art==='pork'?'--accent:#81501f;--light:#f6e9cc':'';
+ let extra='';
+ if(t.more){
+  const [txt,d]=t.more;
+  if(typeof d==='number'&&d<t.id)extra='<a class="more" href="'+href(d+'/from/'+t.id)+'">'+icon('sauce')+txt+arrow+'</a>';
+  if(typeof d==='string'&&d.startsWith('https://'))extra='<a class="more" target="_blank" rel="noreferrer" href="'+esc(d)+'">'+txt+icon('link')+'</a>'
+ }
+ const preview=via?'回到'+m.steps.find(k=>k.id===via).title:isEnd?'一起上桌，趁热吃':next?next.title:'返回这餐菜单';
+ const btn=via?nextButton(href(via),'回到下锅步骤'):isEnd?'<button class="cta" data-act="finish">做完了，记一笔</button>':nextButton(href(next?.id),next?'下一步':'返回菜单');
+ return `<article class="step" style="${style}"><div class="row"><span>${t.section}</span><span>${pos+1} / ${group.length}</span></div><div class="progress">${group.map((s,j)=>'<i class="'+(j<=pos?'passed':'')+'"></i>').join('')}</div>
+ <h1>${t.title}</h1><div class="duo"><span>${/火$/.test(t.heat)&&t.heat!=='关火'?icon('fire'):''}${t.heat}</span><span>${/分|秒/.test(t.time)&&!t.time.includes('°')?icon('time'):''}${t.time}</span></div>
+ <div class="method">${t.rows?rows(t):t.text.map(p=>'<p>'+p+'</p>').join('')}</div>
+ <aside class="hint"><strong>${t.tip[0]}</strong>${t.tip[1]}</aside>${extra}
+ ${isEnd&&m.store?'<a class="more" href="'+href(m.store)+'">'+icon('save')+'剩菜怎么放'+arrow+'</a>':''}
+ <div class="step-end"><div class="pre">${isEnd?'现在':'接下来'}<b>${preview}</b></div><div class="stepnav">
+ <a class="aux" href="${href(prev?.id)}">${prev?'上一步':'返回菜单'}</a>${btn}</div></div></article>`
+}
+function menuList(q=''){
+ return menus.filter(n=>(n.date+n.title+orderTitle(n)).includes(q.trim())).map(n=>`<a class="entry sheet" href="${href('',n)}"><div class="row"><time class="kicker">${pretty(n.date)}</time>${arrow}</div><h2>${n.title}</h2><p class="desc">${orderTitle(n)}</p></a>`).join('')||'<p class="notice">没有找到这道菜，换个关键词试试。</p>'
+}
+function valid(r){return r&&typeof r.id==='string'&&/^[a-z0-9-]{8,80}$/i.test(r.id)&&typeof r.note==='string'&&r.note.length<=500&&Number.isSafeInteger(r.at)&&r.at>0&&r.at<8640000000000000&&typeof r.meal==='string'&&/^[a-z0-9-]+$/.test(r.meal)}
+function records(){
+ let keys=[];
+ try{keys=Object.keys(localStorage)}catch{errorSaving()}
+ for(const k of Object.keys(transient))keys.push(prefix+k);
+ return Array.from(new Set(keys)).filter(s=>s.startsWith(prefix+'log:')).map(k=>read(k.slice(prefix.length),null)).filter(valid).sort((a,b)=>b.at-a.at)
+}
+function recordList(){
+ const items=records();
+ return `<div class="row"><b>共 ${items.length} 次</b><div class="flex">${items.length?'<button class="small" data-act="export">导出记录</button>':''}<button class="small" data-act="import">导入记录</button></div></div>
+ <input hidden type="file" accept="application/json,.json" id="file">
+ <p class="desc">记录和心得仅保存在此浏览器。换设备或清除浏览器数据前，请先导出备份。</p>
+ ${items.length?items.map(r=>{let n=menus.find(k=>k.id===r.meal);return `<article class="sheet"><div class="row"><time class="kicker">${new Date(r.at).toLocaleString('zh-CN',{year:'numeric',month:'long',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false})}</time><button class="small" data-act="edit" data-id="${r.id}">编辑</button></div><h2>${n?.title||'以往菜单'}</h2><p class="desc">${n?orderTitle(n):esc(r.meal)}</p>${r.note?'<p class="note">'+esc(r.note)+'</p>':''}${n?'<a class="more" href="'+href('',n)+'">再做这顿'+arrow+'</a>':''}</article>`}).join(''):'<p class="notice">还没有做菜记录。做好一餐后，点「做完了，记一笔」就能在这里找到。</p>'}`
+}
+function archive(logs){
+ return `<section class="panel"><h1>菜单与记录</h1><div class="tab"><a class="${logs?'':'on'}" href="#menus">历次菜单 · ${menus.length}</a><a class="${logs?'on':''}" href="#records">做菜记录 · ${records().length}</a></div>
+ ${logs?'<div style="margin-top:18px">'+recordList()+'</div>':'<input type="search" id="query" placeholder="搜菜名或日期" aria-label="搜索菜名或日期"><div id="list">'+menuList()+'</div>'}</section>`
+}
+function dialog(html){box.innerHTML=html;if(!box.open)box.showModal()}
+function editor(r){
+ let meal=r?menus.find(q=>q.id===r.meal):m;
+ dialog(`<form id="editor"><h2>${r?'编辑做菜记录':'记下这一餐'}</h2><p class="desc">${meal?orderTitle(meal):'以往菜单'}</p>
+ <label>做菜心得（选填）<textarea name="note" maxlength="500" rows="3" placeholder="比如，下次小米辣只放两圈">${esc(r?.note||'')}</textarea></label>
+ <p class="desc">仅保存在当前浏览器，不会发布到网页。</p>
+ <div class="stepnav"><button type="button" class="aux" data-act="cancel">取消</button><button class="cta" type="submit">保存记录</button></div>
+ ${r?'<button type="button" class="mark" data-act="remove" data-id="'+r.id+'">删除这条记录</button>':''}</form>`);
+ const row=r||{id:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2),at:Date.now(),meal:meal.id};
+ const form=document.querySelector('#editor');
+ form.onsubmit=e=>{
+  e.preventDefault();if(!box.open||form.dataset.sent)return;
+  form.dataset.sent='1';row.note=form.elements.note.value.trim();let ok=write('log:'+row.id,row);
+  if(!r&&ok){write(row.meal+':step',0);write(row.meal+':checked',[])}
+  box.close();if(location.hash==='#records')render();else location.hash='records';toast(ok?'已保存这次做菜记录':'记录仅临时保留，请导出备份')
+ }
+}
+function confirmAction(question,yes,fn){
+ dialog('<h2>'+question+'</h2><div class="stepnav"><button class="aux" data-act="cancel">取消</button><button class="cta" id="yes">'+yes+'</button></div>');
+ document.querySelector('#yes').onclick=()=>{box.close();fn()}
+}
+function render(){
+ if(box.open)box.close();
+ const [part,id,view,from,src]=location.hash.slice(1).split('/');
+ m=menus.find(k=>k.id===id)||menus[0];
+ let html='',title='开饭啦',l=navLink('#menus','菜单与记录','book');
+ const t=m.steps.find(s=>String(s.id)===view);
+ const via=from==='from'&&m.steps.find(k=>k.id===+src&&k.more?.[1]===t?.id)?+src:0;
+ if(part==='menus'||part==='records'){
+  html=archive(part==='records');l=navLink('#','最新菜单','back')
+ }else if(part==='m'&&m.id!==id){
+  html='<section class="panel"><h1>暂时找不到这餐</h1><p class="desc">请刷新页面，或去历次菜单查找。</p><a href="#menus" class="cta rest">查看历次菜单</a></section>'
+ }else if(view){
+  l=navLink(href(),'这餐菜单','back');
+  html=view==='shop'?shop():view==='plan'?plan():view==='sauces'?sauces():t?step(t,via):mealHome()
+ }else html=mealHome();
+ nav.innerHTML=l;app.innerHTML=html;counter();window.scrollTo(0,0);
+ document.title=(app.querySelector('h1')?.textContent||m.title)+' · 开饭啦';
+}
+function backup(){
+ const blob=new Blob([JSON.stringify({kind:'one-pan-v1',records:records()},null,2)],{type:'application/json'});
+ const a=document.createElement('a');a.download='开饭啦-做菜记录-'+new Date().toISOString().slice(0,10)+'.json';a.href=URL.createObjectURL(blob);document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),10000)
+}
+async function restore(f){
+ if(!f)return;
+ try{
+  if(f.size>10e6)throw Error();
+  const obj=JSON.parse(await f.text());
+  if(obj.kind!=='one-pan-v1'||!Array.isArray(obj.records)||!obj.records.every(valid))throw Error();
+  const saved=new Set(records().map(r=>r.id));let n=0;
+  for(let r of obj.records)if(!saved.has(r.id)){
+   const {id,at,meal,note}=r;write('log:'+id,{id,at,meal,note});saved.add(id);n++
+  }
+  render();toast(n?'已添加 '+n+' 条记录':'没有新的记录')
+ }catch{toast('无法导入，请选择本站导出的记录文件')}
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-act]');if(!b)return;
+ const act=b.dataset.act,id=b.dataset.id;
+ if(act==='finish')editor();
+ if(act==='edit'){let r=records().find(t=>t.id===id);if(r)editor(r)}
+ if(act==='cancel')box.close();
+ if(act==='remove')confirmAction('删除这一次的记录？','删除',()=>{write('log:'+id,null);render()});
+ if(act==='uncheck')confirmAction('清空这餐的勾选？','清空',()=>{write(m.id+':checked',[]);app.querySelectorAll('input:checked').forEach(v=>v.checked=false);counter()});
+ if(act==='export')backup();
+ if(act==='import')document.querySelector('#file').click()
+});
+app.addEventListener('change',e=>{
+ if(e.target.type==='checkbox'){
+  write(m.id+':checked',[...app.querySelectorAll('input:checked')].map(v=>v.dataset.id));counter()
+ }
+ if(e.target.id==='file'){const f=e.target.files[0];e.target.value='';restore(f)}
+});
+app.addEventListener('input',e=>{if(e.target.id==='query')document.querySelector('#list').innerHTML=menuList(e.target.value)});
+window.addEventListener('hashchange',render);
+window.addEventListener('storage',e=>{if(e.key?.startsWith(prefix+'log:')&&location.hash==='#records'&&!box.open)render()});
+render();
+</script>
+</body>
+</html>
