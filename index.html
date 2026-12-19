@@ -81,6 +81,14 @@ h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6p
  .head{height:56px}.hero{padding-top:10px}.dish{min-height:74px}.dishes{padding:13px}.dish>svg:first-child{width:22%}.dish strong{font-size:19px}
  .step{min-height:calc(100dvh - 58px)}.method p{line-height:1.48}.stepnav>*{min-height:52px}.hint{font-size:18px}
 }
+.amount{white-space:nowrap}.method .amount.watt{color:var(--accent);font-weight:700}
+.duo .watts{font-variant-numeric:tabular-nums;white-space:nowrap}
+.duo.widePower span{font-size:clamp(15px,4.5vw,22px);padding-inline:4px;white-space:nowrap}
+.duo.widePower .ic{display:none}
+@media(max-width:345px){.duo.widePower span{font-size:14px}}
+.powerList h3{margin:22px 0 5px;font-size:18px;color:var(--red)}
+.powerList .line{font-size:18px;padding-block:13px}
+.powerList .line b{margin-left:auto;white-space:normal;text-align:right}
 </style>
 </head>
 <body>
@@ -110,7 +118,7 @@ h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6p
       },
       {
         "name": "照烧香煎松板肉",
-        "detail": "200 克 · 煎至金黄，小火收汁",
+        "detail": "200 克 · 煎至金黄，600 W 收汁",
         "art": "pork",
         "start": 21
       },
@@ -128,7 +136,7 @@ h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6p
         5
       ],
       [
-        "焖牛蛙，盛入深碗保温",
+        "焖牛蛙，盖好保温",
         "20～24 分钟",
         13
       ],
@@ -232,14 +240,14 @@ h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6p
         "id": 5,
         "section": "开工前准备",
         "title": "把锅和碗摆好",
-        "heat": "开火前",
+        "heat": "开机前",
         "time": "用一个平底锅",
         "tip": [
           "先洗菜，再碰生肉",
           "生牛蛙和猪肉分开冷藏。盛过生肉的碗和夹子，别直接拿来盛熟菜。"
         ],
         "text": [
-          "拿一只带盖平底锅，备好锅铲、量勺和食品温度计。",
+          "备好带盖平底锅、锅铲、量勺和食品温度计。选电磁炉的手动功率模式（W）。",
           "大碗调牛蛙汁，小碗调照烧汁。备一个深碗、两个菜盘，再拿两个盖子保温。"
         ]
       },
@@ -386,41 +394,41 @@ h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6p
         "heat": "已宰切",
         "time": "3 只",
         "tip": [
-          "开火前看一眼",
-          "姜蒜、小米辣、大碗牛蛙汁和锅盖都放在手边。"
+          "功率怎么选",
+          "每一步的瓦数是建议起点。没有相同档位时，先选接近且略低的一档。"
         ],
         "text": [
           "倒掉包装里的积液，用厨房纸吸去蛙块表面的水。把厚实的后腿块挑到一边。",
-          "蛙块不用腌。洗净双手，清理刀板和台面。"
+          "不用腌。洗净双手，清理刀板和台面。把姜蒜、小米辣、牛蛙汁和锅盖放在手边。"
         ]
       },
       {
         "id": 13,
         "section": "蒜香微辣焖牛蛙",
         "title": "先炒香姜蒜",
-        "heat": "中火",
+        "heat": "800 W",
         "time": "约 20 秒",
         "tip": [
           "闻到蒜香就下牛蛙",
-          "蒜末边缘刚泛黄就可以了。颜色变深得太快，先调小火。"
+          "蒜末边缘微黄就下牛蛙。若几秒内就变黄，先降到 600 W。"
         ],
         "text": [
-          "平底锅里倒 2 汤匙油，转动锅身，让油铺开。",
-          "油开始流动、还没冒烟时，下姜片 4 片、蒜末 25 克，不停翻动。"
+          "平底锅里倒 2 汤匙油，设为 800 W，转动锅身，让油铺开。",
+          "油能流动、还没冒烟时，放姜片 4 片和蒜末 25 克，翻炒约 20 秒。"
         ]
       },
       {
         "id": 14,
         "section": "蒜香微辣焖牛蛙",
         "title": "把牛蛙炒匀",
-        "heat": "中大火",
+        "heat": "1400 W",
         "time": "约 3 分钟",
         "tip": [
           "表面变白后还要焖",
           "把碰过生蛙的夹子放到水槽边，出锅另用干净餐具。"
         ],
         "text": [
-          "先用夹子把厚的后腿块放进锅，再放其余蛙块。贴近锅面轻放，防止溅油。",
+          "先放厚的后腿块，再放其余蛙块。贴近锅面轻放，防止溅油。放完调到 1400 W，开始计时。",
           "从锅底往上翻，让每块都沾上姜蒜和油。"
         ]
       },
@@ -428,14 +436,14 @@ h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6p
         "id": 15,
         "section": "蒜香微辣焖牛蛙",
         "title": "倒入牛蛙汁",
-        "heat": "大火",
+        "heat": "1800 W",
         "time": "煮到整锅冒泡",
         "tip": [
-          "现在还不计时",
-          "等锅中央也连续冒泡，盖上锅盖，调小火再计时。"
+          "什么时候开始计时",
+          "等锅中央也连续冒泡，盖好锅盖，调到 600 W，开始计时。"
         ],
         "text": [
-          "大碗里的汁再搅几下，沿锅边慢慢倒完。",
+          "把大碗里的牛蛙汁搅匀，沿锅边慢慢倒完，再升到 1800 W。",
           "放入去籽的小米辣 2～3 圈。翻动蛙块，让厚的后腿块浸在汤汁里。"
         ],
         "more": [
@@ -447,14 +455,14 @@ h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6p
         "id": 16,
         "section": "蒜香微辣焖牛蛙",
         "title": "盖上锅盖焖牛蛙",
-        "heat": "中小火",
+        "heat": "600 W",
         "time": "12～15 分钟",
         "tip": [
           "同时做",
           "在灶边洗净生肉用具，摆好碗筷。第 12 分钟测温。"
         ],
         "text": [
-          "盖上锅盖，让汤汁一直轻轻冒泡。焖到第 5 分钟、第 10 分钟时各翻一次。",
+          "先用 600 W 保持汤汁轻轻冒泡。若不再冒泡，升到 800 W。焖到第 5 和第 10 分钟各翻一次。",
           "如果汤快干了，补 2 汤匙热水，再盖好。"
         ]
       },
@@ -462,14 +470,14 @@ h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6p
         "id": 17,
         "section": "蒜香微辣焖牛蛙",
         "title": "测最厚的蛙腿",
-        "heat": "保持微沸",
+        "heat": "600 W 或 800 W",
         "time": "75°C 至少 30 秒",
         "tip": [
           "没有温度计时",
           "切开厚块，骨边也要滚烫，肉不透明、无血水。拿不准就继续煮，测温更可靠。"
         ],
         "text": [
-          "选几块厚蛙腿。探针避开骨头，插到肉的中心。",
+          "保持刚才能让汤汁轻轻冒泡的档位。选几块厚蛙腿，探针避开骨头，插到肉的中心。",
           "达到 75°C 后至少保持 30 秒。不够热就继续焖，再测。"
         ],
         "more": [
@@ -481,14 +489,14 @@ h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6p
         "id": 18,
         "section": "蒜香微辣焖牛蛙",
         "title": "留一点汤汁拌饭",
-        "heat": "中大火",
+        "heat": "1400 W",
         "time": "约 1～2 分钟",
         "tip": [
           "汤汁已经不多时",
           "可以直接关火。别等汁全干了才出锅，蒜末容易粘底。"
         ],
         "text": [
-          "确认牛蛙熟透后，揭盖翻动，让多余的水分蒸发。",
+          "确认牛蛙熟透后，汤汁还多才调到 1400 W。揭盖翻动，收汁约 1～2 分钟。",
           "汤汁能薄薄挂在蛙块上，锅底还留几勺汁时就关火。"
         ]
       },
@@ -526,22 +534,22 @@ h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6p
         "id": 21,
         "section": "照烧香煎松板肉",
         "title": "先煎第一面",
-        "heat": "中火",
-        "time": "约 2～3 分钟",
+        "heat": "800 W → 1200 W",
+        "time": "煎 2～3 分钟",
         "tip": [
           "看肉片的边缘",
           "肉边变白，夹起一角看见金黄色就翻面。锅小就分批煎，别叠放。"
         ],
         "text": [
-          "锅里加 1 茶匙油。油热到轻轻晃锅就能流动时，摊开 200 克松板肉。",
-          "先别急着翻，等底面变金黄。"
+          "锅里加 1 茶匙油，设为 800 W，热油约 30 秒。轻晃锅，油能铺开就放入 200 克松板肉。",
+          "肉片摊开后调到 1200 W，从这时开始计时。先别急着翻面。"
         ]
       },
       {
         "id": 22,
         "section": "照烧香煎松板肉",
         "title": "翻面煎到金黄",
-        "heat": "中火",
+        "heat": "1200 W",
         "time": "再煎 2～3 分钟",
         "tip": [
           "先别放照烧汁",
@@ -549,14 +557,14 @@ h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6p
         ],
         "text": [
           "把每片肉翻到另一面。用锅铲轻压卷起的边缘，让肉片贴住锅底。",
-          "两面都出现浅金色的焦边时，转中小火。"
+          "两面都煎出浅金色焦边后，降到 800 W，检查熟度。"
         ]
       },
       {
         "id": 23,
         "section": "照烧香煎松板肉",
         "title": "检查最厚的肉片",
-        "heat": "中小火",
+        "heat": "800 W",
         "time": "75°C 至少 30 秒",
         "tip": [
           "肉片太薄，没法测温时",
@@ -574,15 +582,15 @@ h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6p
       {
         "id": 24,
         "section": "照烧香煎松板肉",
-        "title": "小火裹上照烧汁",
-        "heat": "小火",
+        "title": "裹上照烧汁",
+        "heat": "600 W",
         "time": "30～60 秒",
         "tip": [
           "汁能挂住就关火",
           "如果酱汁一下子变得很稠，立刻关火，借余温翻匀。"
         ],
         "text": [
-          "小碗里是照烧汁 2 汤匙和水 1 汤匙。搅匀后倒进锅里。",
+          "肉熟后降到 600 W。小碗里有照烧汁 2 汤匙和水 1 汤匙，搅匀后倒入锅中。",
           "用干净的夹子来回翻面，让两面都裹上亮亮的汁。"
         ],
         "more": [
@@ -624,14 +632,14 @@ h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6p
         "id": 27,
         "section": "葱油清炒太湖菜",
         "title": "葱白煸出香味",
-        "heat": "中小火",
+        "heat": "800 W",
         "time": "约 20 秒",
         "tip": [
           "葱绿先留着",
           "葱白刚开始变软就放菜梗，别等葱白发黑。"
         ],
         "text": [
-          "锅中倒 1 汤匙油，放入给太湖菜留的葱白段。",
+          "锅中倒 1 汤匙油，设为 800 W。放入给太湖菜留的葱白段，开始计时。",
           "用锅铲拨动，看到葱白周围冒出细小气泡，闻到葱香。"
         ]
       },
@@ -639,14 +647,14 @@ h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6p
         "id": 28,
         "section": "葱油清炒太湖菜",
         "title": "厚菜梗先下锅",
-        "heat": "中大火",
+        "heat": "1600 W",
         "time": "约 1 分钟",
         "tip": [
           "如果锅底发干",
           "沿锅边加 1 汤匙清水。已经有菜汁就不用再加。"
         ],
         "text": [
-          "先把太湖菜的梗全部倒进锅里，叶子留到下一步。",
+          "先放入太湖菜的菜梗，调到 1600 W。叶子留到下一步。",
           "从锅底往上翻，让每根菜梗都沾到葱油，炒到边缘略微透亮。"
         ]
       },
@@ -654,14 +662,14 @@ h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6p
         "id": 29,
         "section": "葱油清炒太湖菜",
         "title": "加入菜叶快炒",
-        "heat": "中大火",
+        "heat": "1600 W",
         "time": "约 2 分钟",
         "tip": [
           "检查最厚的菜梗",
           "锅铲能轻松压弯菜梗就好。还硬的话，再翻炒 30 秒。"
         ],
         "text": [
-          "把剩下的菜叶放进去。用锅铲托起底下的菜梗，翻到菜叶上面。",
+          "保持 1600 W，放入菜叶。用锅铲托起底下的菜梗，翻到菜叶上面。",
           "反复翻炒，直到叶子变软，颜色鲜绿。"
         ]
       },
@@ -669,14 +677,14 @@ h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6p
         "id": 30,
         "section": "葱油清炒太湖菜",
         "title": "撒盐，马上出锅",
-        "heat": "中大火",
+        "heat": "1200 W",
         "time": "约 30 秒",
         "tip": [
           "现在开饭",
           "揭开牛蛙和松板肉的盖子，三道菜一起上桌。青菜趁热吃。"
         ],
         "text": [
-          "均匀撒入 1/4 茶匙盐，放入剩下的葱绿段，翻匀就关火。",
+          "降到 1200 W，均匀撒入 1/4 茶匙盐，放入剩下的葱绿段，翻匀就关火。",
           "立刻装盘，别把青菜留在热锅里。"
         ]
       },
@@ -691,7 +699,7 @@ h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6p
           "生肉和熟菜分开存放。熟菜尽量明天吃，冷藏超过 3 天就丢弃。"
         ],
         "text": [
-          "确认炉火已关。需要留到明天的菜，用干净餐具分进小浅盒，盖好放进冰箱。",
+          "确认电磁炉已关。需要留到明天的菜，用干净餐具分进小浅盒，盖好放进冰箱。",
           "从出锅起算，尽快冷藏，不必等到完全凉透。"
         ],
         "more": [
@@ -703,14 +711,14 @@ h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6p
         "id": 32,
         "section": "收尾和保存",
         "title": "下顿只热要吃的量",
-        "heat": "彻底热透",
+        "heat": "1000 W",
         "time": "75°C 至少 30 秒",
         "tip": [
           "只复热一次",
           "加热后就吃完。已经复热过的那份，不再放回冰箱。"
         ],
         "text": [
-          "把要吃的一份倒进平底锅。汁少就加 1 汤匙水，中火加盖焖热，中途翻动。",
+          "只把要吃的一份倒进锅。汁少就加 1 汤匙水。设为 1000 W，加盖焖热，中途翻动。",
           "让汤汁滚开，最厚处中心达到 75°C 并保持至少 30 秒。"
         ],
         "more": [
@@ -736,7 +744,7 @@ const symbols={
  sauce:'M2 12H22Q20 19 12 19T2 12M9 21H15M6 9Q4 7 7 5M12 9L20 2M16 9L22 5',
  save:'M3 7H21V11H3ZM4 11V20H20V11M9 7V4H15V7M10 15H14',
  done:'M20 12V19Q20 21 18 21H5Q3 21 3 19V6Q3 4 5 4H14M8 11L12 15L22 4',
- fire:'M11 2C11 8 5 9 5 15a7 7 0 1 0 14 0Q19 11 16 8L15 11Q15 6 11 2ZM10 21Q8 18 12 14Q16 18 14 21',
+ watt:'M14 2L4 14H11L10 22L20 10H13L14 2Z',
  link:'M14 3H21V10M21 3L11 13M10 5H4V20H19V14',
 };
 function icon(n,cls=''){return '<svg class="ic '+cls+'" aria-hidden="true" viewBox="0 0 24 24"><path d="'+symbols[n]+'"/></svg>'}
@@ -801,7 +809,7 @@ const nextButton=(link,title)=>'<a class="cta" href="'+link+'">'+title+icon('nex
 const orderTitle=(meal)=>meal.dishes.map(d=>d.name).join('、');
 function mealHome(){
  const st=read(m.id+':step',0),pending=m.steps.find(t=>t.id===st&&st>m.prep&&st<=m.finish);
- const tools=[['shop','购物清单','shop'],['list','出餐顺序','plan'],['sauce','调味汁','sauces'],['save','剩菜保存',m.store]];
+ const tools=[['shop','购物清单','shop'],['list','顺序与功率','plan'],['sauce','调味汁','sauces'],['save','剩菜保存',m.store]];
  return `<section class="hero"><div class="kicker">${pretty(m.date)}</div><h1>${m.title}</h1>${stillLife}
  <div class="flex"><span class="tag">${icon('time')}${m.time}</span><span class="tag">${icon('pan')}${m.pan}</span><span class="tag">${icon('chili')}${m.flavor}</span></div></section>
  <div class="home"><section class="sheet dishes"><div class="row"><h2>这顿吃什么</h2><span>${m.summary}</span></div>
@@ -820,17 +828,33 @@ function shop(){
  <p class="notice">1 汤匙 = 15 毫升，1 茶匙 = 5 毫升。<br>${m.shoppingNote}</p>`+startLink()
 }
 function counter(){let e=document.querySelector('#counter');if(e)e.textContent='已备齐 '+app.querySelectorAll('input:checked').length+' / '+app.querySelectorAll('input[type=checkbox]').length+' 项'}
+function powerList(){
+ const heating=m.steps.filter(s=>/\d\s*W/.test(s.heat));
+ if(!heating.length)return '';
+ let previous='';
+ const rows=heating.map(s=>{
+  const heading=s.section!==previous?'<h3>'+s.section+'</h3>':'';
+  previous=s.section;
+  return heading+'<a class="line" href="'+href(s.id)+'"><span>'+s.title+'</span><b>'+s.heat+'</b>'+arrow+'</a>'
+ }).join('');
+ return '<div class="sheet powerList"><h2 class="miniTitle">电磁炉功率速查</h2><p class="desc">选手动功率模式。瓦数是建议起点，缺少对应档位时先选附近偏低的一档。</p>'+rows+'</div>'
+}
 function plan(){
- return panel('单锅出餐顺序')+`<div class="desc">全程预估 ${m.time}，含两道菜之间清锅的时间。</div><div class="sheet">${m.timings.map(([name,len,id])=>`<a class="line" href="${href(id)}"><span>${name}</span><b>${len}</b>${arrow}</a>`).join('')}</div><p class="notice">${m.planNote||'先做耐放的菜，最后炒青菜。'}</p>`+startLink()
+ return panel('单锅出餐顺序')+`<div class="desc">预计 ${m.time}，含洗锅时间。</div><div class="sheet">${m.timings.map(([name,len,id])=>`<a class="line" href="${href(id)}"><span>${name}</span><b>${len}</b>${arrow}</a>`).join('')}</div><p class="notice">${m.planNote||'先做耐放的菜，最后炒青菜。'}</p>`+powerList()+startLink()
 }
 function rows(t){return t.rows.map(([key,val])=>`<div class="line"><span>${key}</span><b>${val}</b></div>`).join('')}
 function sauces(){
  return panel('调味汁配比')+'<div class="desc">1 汤匙 = 15 毫升，1 茶匙 = 5 毫升。</div>'+m.sauces.map(id=>{let t=m.steps.find(k=>k.id===id);return '<div class="sheet"><h2 class="miniTitle">'+t.title+'</h2>'+rows(t)+'<p class="notice">'+t.tip[1]+'</p></div>'}).join('')+startLink()
 }
+function measures(text){
+ return esc(text).replace(/(?:\d+(?:[./～]\d+)?\s?(?:W|°C|分钟|小时|秒|汤匙|茶匙|毫升|厘米|毫米|克|圈|片|只))/g,
+   v=>'<span class="amount'+(v.endsWith('W')?' watt':'')+'">'+v+'</span>');
+}
 function step(t,via){
  const i=m.steps.indexOf(t),group=m.steps.filter(k=>k.section===t.section),pos=group.indexOf(t);
  let prev=m.steps[i-1],next=m.steps[i+1],isEnd=t.id===m.finish;
  if(!via&&t.id<=m.finish)write(m.id+':step',t.id);
+ const watts=/\d\s*W/.test(t.heat);
  const dish=m.dishes.find(d=>d.name===t.section);
  const style=dish?.art==='stew'?'--accent:#a1401e;--light:#f9e6d7':dish?.art==='pork'?'--accent:#81501f;--light:#f6e9cc':'';
  let extra='';
@@ -842,9 +866,9 @@ function step(t,via){
  const preview=via?'回到'+m.steps.find(k=>k.id===via).title:isEnd?'一起上桌，趁热吃':next?next.title:'返回这餐菜单';
  const btn=via?nextButton(href(via),'回到下锅步骤'):isEnd?'<button class="cta" data-act="finish">做完了，记一笔</button>':nextButton(href(next?.id),next?'下一步':'返回菜单');
  return `<article class="step" style="${style}"><div class="row"><span>${t.section}</span><span>${pos+1} / ${group.length}</span></div><div class="progress">${group.map((s,j)=>'<i class="'+(j<=pos?'passed':'')+'"></i>').join('')}</div>
- <h1>${t.title}</h1><div class="duo"><span>${/火$/.test(t.heat)&&t.heat!=='关火'?icon('fire'):''}${t.heat}</span><span>${/分|秒/.test(t.time)&&!t.time.includes('°')?icon('time'):''}${t.time}</span></div>
- <div class="method">${t.rows?rows(t):t.text.map(p=>'<p>'+p+'</p>').join('')}</div>
- <aside class="hint"><strong>${t.tip[0]}</strong>${t.tip[1]}</aside>${extra}
+ <h1>${t.title}</h1><div class="duo${watts&&t.heat.length>8?' widePower':''}"><span class="${watts?'watts':''}">${watts?icon('watt'):''}${t.heat}</span><span>${/分|秒/.test(t.time)&&!t.time.includes('°')?icon('time'):''}${t.time}</span></div>
+ <div class="method">${t.rows?rows(t):t.text.map(p=>'<p>'+measures(p)+'</p>').join('')}</div>
+ <aside class="hint"><strong>${t.tip[0]}</strong>${measures(t.tip[1])}</aside>${extra}
  ${isEnd&&m.store?'<a class="more" href="'+href(m.store)+'">'+icon('save')+'剩菜怎么放'+arrow+'</a>':''}
  <div class="step-end"><div class="pre">${isEnd?'现在':'接下来'}<b>${preview}</b></div><div class="stepnav">
  <a class="aux" href="${href(prev?.id)}">${prev?'上一步':'返回菜单'}</a>${btn}</div></div></article>`
