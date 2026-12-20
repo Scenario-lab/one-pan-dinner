@@ -89,6 +89,21 @@ h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6p
 .powerList h3{margin:22px 0 5px;font-size:18px;color:var(--red)}
 .powerList .line{font-size:18px;padding-block:13px}
 .powerList .line b{margin-left:auto;white-space:normal;text-align:right}
+.after-meal{margin-top:9px;border-top:1px dashed #d6cebb;display:flex;gap:13px;align-items:center;padding-top:11px}
+.after-meal svg{width:68px}.after-meal strong{font-size:18px;color:#8e4536}
+.after-meal span{font-size:15px;margin-left:12px;color:var(--faint)}
+@media(max-width:800px){
+ .with-dessert .dish{min-height:83px;padding-block:6px}
+ .with-dessert .dish>svg:first-child{width:22%}
+ .after-meal{gap:9px;margin-top:5px;padding-top:8px}
+ .after-meal svg{width:19%}.after-meal span{display:block;margin:2px 0 0;font-size:14px}
+ .home:has(.with-dessert) .main-cta{grid-row:1;padding-top:0;padding-bottom:0}
+}
+@media(max-width:370px),(max-height:740px) and (max-width:800px){
+ .with-dessert .dish{min-height:70px}
+ .with-dessert .dish>svg:first-child{width:20%}
+ .with-dessert .dish span{font-size:13px}
+}
 </style>
 </head>
 <body>
@@ -100,6 +115,673 @@ h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6p
 <noscript>请在支持 JavaScript 的浏览器中打开菜谱。</noscript>
 <script type="application/json" id="menus">
 [
+  {
+    "id": "2026-12-20-dinner",
+    "date": "2026-12-20",
+    "title": "两人晚餐",
+    "time": "45～60 分钟",
+    "flavor": "可微辣",
+    "pan": "一个平底锅",
+    "summary": "四菜一甜点",
+    "planNote": "鱼带汁盖好，预计等 18～24 分钟。白虾沥干后松盖。两道香芹接着炒，先清淡后咸鲜，中间不用洗锅。",
+    "dessert": {
+      "name": "草莓雪媚娘",
+      "detail": "140 克 · 饭后两人分"
+    },
+    "dishes": [
+      {
+        "name": "葱姜焖鲈鱼",
+        "detail": "约 300 克 · 整条焖，不翻面",
+        "art": "bass",
+        "start": 14
+      },
+      {
+        "name": "白灼虾",
+        "detail": "100 克 · 带壳水煮",
+        "art": "shrimp",
+        "start": 19
+      },
+      {
+        "name": "清炒香芹",
+        "detail": "香芹 250 克 · 蒜香清脆",
+        "art": "celery",
+        "start": 23
+      },
+      {
+        "name": "香芹炒肉丝",
+        "detail": "香芹 250 克 · 里脊 120 克",
+        "art": "strips",
+        "start": 26
+      }
+    ],
+    "timings": [
+      [
+        "洗切、调汁、腌肉",
+        "15～20 分钟",
+        5
+      ],
+      [
+        "葱姜焖鲈鱼",
+        "12～16 分钟",
+        14
+      ],
+      [
+        "洗锅、白灼虾",
+        "8～10 分钟",
+        19
+      ],
+      [
+        "清炒香芹",
+        "3～4 分钟",
+        23
+      ],
+      [
+        "香芹炒肉丝",
+        "7～10 分钟",
+        26
+      ]
+    ],
+    "shop": [
+      [
+        "这顿的主料和甜点",
+        [
+          [
+            "开膛鲈鱼",
+            "1 条约 300 克"
+          ],
+          [
+            "带壳白虾",
+            "100 克"
+          ],
+          [
+            "香芹",
+            "500 克"
+          ],
+          [
+            "猪里脊",
+            "120 克"
+          ],
+          [
+            "草莓雪媚娘",
+            "140 克"
+          ]
+        ]
+      ],
+      [
+        "检查家里有没有",
+        [
+          [
+            "小葱",
+            "2 根"
+          ],
+          [
+            "生姜",
+            "8 片"
+          ],
+          [
+            "大蒜",
+            "4 瓣"
+          ],
+          [
+            "小米辣（可选）",
+            "2 圈"
+          ],
+          [
+            "生抽",
+            "2 汤匙"
+          ],
+          [
+            "料酒",
+            "1 汤匙加 1 茶匙"
+          ],
+          [
+            "蚝油",
+            "1 茶匙"
+          ],
+          [
+            "淀粉",
+            "1 茶匙"
+          ],
+          [
+            "白糖",
+            "半茶匙"
+          ],
+          [
+            "盐",
+            "3/4 茶匙"
+          ],
+          [
+            "食用油",
+            "35 毫升"
+          ],
+          [
+            "清水",
+            "800 毫升"
+          ]
+        ]
+      ]
+    ],
+    "shoppingNote": "香芹一把分两份，不用再买第二把。清水含调汁、腌肉和煮虾的用量，另留一点水防烧干。",
+    "sauces": [
+      8,
+      9,
+      11
+    ],
+    "prep": 5,
+    "finish": 31,
+    "store": 32,
+    "steps": [
+      {
+        "id": 5,
+        "section": "开工前准备",
+        "title": "把锅和餐具备好",
+        "heat": "不开火",
+        "time": "两人份",
+        "tip": [
+          "先把食材放好",
+          "鱼、虾、猪肉分开冷藏。雪媚娘按包装要求保存，饭后再拿。"
+        ],
+        "text": [
+          "备好带盖平底锅、锅铲、量勺、食品温度计和两只调汁碗。",
+          "摆好一个深鱼盘、三个菜盘和一个临时放熟肉的小碗。"
+        ]
+      },
+      {
+        "id": 6,
+        "section": "开工前准备",
+        "title": "香芹分成两份",
+        "heat": "香芹 500 克",
+        "time": "各约 250 克",
+        "tip": [
+          "不用再买一把",
+          "500 克是整把的分量，去根去老叶后，把剩下的平分就行。"
+        ],
+        "text": [
+          "切掉根部，摘去老叶，洗净沥干。粗梗纵向剖开，全部切成 4 厘米长的段。",
+          "按分量平分。嫩梗留给清炒，另一份配里脊。"
+        ]
+      },
+      {
+        "id": 7,
+        "section": "开工前准备",
+        "title": "分好葱姜蒜",
+        "heat": "小葱 2 根",
+        "time": "姜 8 片",
+        "tip": [
+          "肉丝配一点辣味",
+          "单独留去籽小米辣 2 个薄圈。不吃辣可省，清炒那份不放辣椒。"
+        ],
+        "text": [
+          "葱白切成 5 厘米长的段，葱绿切细丝。姜切 8 片，鱼用 5 片，虾用 3 片。",
+          "蒜 4 瓣切末，分成两堆，每盘香芹各用一堆。"
+        ]
+      },
+      {
+        "id": 8,
+        "section": "开工前准备",
+        "title": "调好焖鱼汁",
+        "heat": "大碗",
+        "time": "搅匀备用",
+        "tip": [
+          "鱼汁不用再加盐",
+          "搅到糖化开。先把大碗放在锅旁，等鱼铺好再沿锅边倒入。"
+        ],
+        "rows": [
+          [
+            "清水",
+            "180 毫升"
+          ],
+          [
+            "生抽",
+            "1 汤匙"
+          ],
+          [
+            "料酒",
+            "1 汤匙"
+          ],
+          [
+            "白糖",
+            "半茶匙"
+          ]
+        ]
+      },
+      {
+        "id": 9,
+        "section": "开工前准备",
+        "title": "调好肉丝碗汁",
+        "heat": "小碗",
+        "time": "最后再放",
+        "tip": [
+          "跟腌料分开",
+          "这碗汁在肉丝回锅时用。用干净勺子搅散蚝油，别拿它腌生肉。"
+        ],
+        "rows": [
+          [
+            "生抽",
+            "2 茶匙"
+          ],
+          [
+            "蚝油",
+            "1 茶匙"
+          ],
+          [
+            "清水",
+            "1 汤匙"
+          ]
+        ]
+      },
+      {
+        "id": 10,
+        "section": "开工前准备",
+        "title": "里脊逆纹切丝",
+        "heat": "猪里脊",
+        "time": "120 克",
+        "tip": [
+          "粗细尽量一致",
+          "每根约 4 厘米长，和香芹差不多。切好放进生肉碗，洗净双手。"
+        ],
+        "text": [
+          "用生肉专用刀板，先把里脊切成约 4 毫米厚的片。",
+          "把肉片摊开，看清肌肉纹路。刀口横着切断纹路，切成约 4 毫米宽的肉丝。"
+        ]
+      },
+      {
+        "id": 11,
+        "section": "开工前准备",
+        "title": "抓匀肉丝再冷藏",
+        "heat": "盖好冷藏",
+        "time": "至少 10 分钟",
+        "tip": [
+          "按上面的顺序加",
+          "先抓到水分被吸收，再拌入淀粉，最后拌油。盖好冷藏，清炒香芹出锅后再取。"
+        ],
+        "rows": [
+          [
+            "生抽",
+            "1 茶匙"
+          ],
+          [
+            "料酒",
+            "1 茶匙"
+          ],
+          [
+            "清水",
+            "1 茶匙"
+          ],
+          [
+            "淀粉",
+            "1 茶匙"
+          ],
+          [
+            "食用油",
+            "1 茶匙"
+          ]
+        ]
+      },
+      {
+        "id": 12,
+        "section": "开工前准备",
+        "title": "白虾留壳去虾线",
+        "heat": "带壳白虾",
+        "time": "100 克",
+        "tip": [
+          "只用水、姜和盐",
+          "虾不用剥壳，也不用腌。洗净双手和用过的工具，再处理鱼。"
+        ],
+        "text": [
+          "保留虾壳，用牙签从虾背第二节的壳缝轻轻挑出虾线。",
+          "用细水流冲净，沥干装碗，盖好放回冰箱。"
+        ]
+      },
+      {
+        "id": 13,
+        "section": "开工前准备",
+        "title": "检查处理好的鲈鱼",
+        "heat": "已开膛",
+        "time": "1 条约 300 克",
+        "tip": [
+          "准备开锅",
+          "清洗双手、刀板和台面。取出葱白、姜片和大碗焖鱼汁。"
+        ],
+        "text": [
+          "检查鱼鳃、鱼鳞和腹腔残留是否清理干净。轻轻擦去血水，用厨房纸吸干表面。",
+          "先在冷锅里比一下长度。整条放不下，就在鱼身中间切成两段。"
+        ]
+      },
+      {
+        "id": 14,
+        "section": "葱姜焖鲈鱼",
+        "title": "把鱼铺在葱姜上",
+        "heat": "不开火",
+        "time": "先铺再焖",
+        "tip": [
+          "整条鱼不用翻面",
+          "葱姜垫底能减少粘锅。把锅盖放在手边，下一步倒入焖鱼汁。"
+        ],
+        "text": [
+          "冷锅放 1 茶匙油，转动锅身铺开。把葱白段和 5 片姜铺在锅底。",
+          "把鱼平放在葱姜上。分成两段的鱼也要平铺，不要叠起来。"
+        ]
+      },
+      {
+        "id": 15,
+        "section": "葱姜焖鲈鱼",
+        "title": "沿锅边倒入鱼汁",
+        "heat": "1600 W",
+        "time": "约 2～3 分钟",
+        "tip": [
+          "从冒泡开始算焖鱼时间",
+          "如果提前沸腾，马上转到 800 W，不用等满 3 分钟。"
+        ],
+        "text": [
+          "把大碗里的焖鱼汁搅匀，沿锅边全部倒入。电磁炉选手动功率，设为 1600 W。",
+          "等鱼身两侧的汤汁都连续冒泡，再盖好锅盖，调至 800 W。"
+        ],
+        "more": [
+          "查看焖鱼汁配比",
+          8
+        ]
+      },
+      {
+        "id": 16,
+        "section": "葱姜焖鲈鱼",
+        "title": "盖上锅盖焖鱼",
+        "heat": "800 W",
+        "time": "约 9～12 分钟",
+        "tip": [
+          "同时做",
+          "守在锅边，量好煮虾用的 600 毫升水和半茶匙盐。若鱼汁快干，添 2 汤匙热水。"
+        ],
+        "text": [
+          "从盖好锅盖起计时，让汤汁持续冒小泡。若翻滚太猛，降至 600 W。",
+          "第 5 分钟揭盖，用勺子把锅里的热汁淋到鱼背上 3 次，盖好继续焖。"
+        ]
+      },
+      {
+        "id": 17,
+        "section": "葱姜焖鲈鱼",
+        "title": "检查鱼背最厚处",
+        "heat": "600 W 或 800 W",
+        "time": "75°C 至少 30 秒",
+        "tip": [
+          "没有温度计时",
+          "拨开鱼背最厚的肉，靠骨处也要滚烫、不透明，能轻松离骨。若仍半透明就继续焖。"
+        ],
+        "text": [
+          "焖到第 9 分钟开始检查，保持汤汁冒小泡。把干净的探针插进鱼背最厚处，避开鱼骨。",
+          "中心达到 75°C 后保持至少 30 秒。没达到就再焖 1 分钟，重新测温。"
+        ],
+        "more": [
+          "食物安全中心 · 鱼肉熟度",
+          "https://www.cfs.gov.hk/sc_chi/consumer_zone/safefood_all/five_keys_apply_cook.html"
+        ]
+      },
+      {
+        "id": 18,
+        "section": "葱姜焖鲈鱼",
+        "title": "浇上热汁，盖好保温",
+        "heat": "关火",
+        "time": "盛入深盘",
+        "tip": [
+          "下一道要用清水",
+          "锅稍凉后用温水洗净鱼汁，再煮白虾。鱼连汁盖好，最后一起上桌。"
+        ],
+        "text": [
+          "确认鱼熟后关火。用干净的宽锅铲托住鱼身，移入深盘，撒上葱绿丝。",
+          "把锅里热汁浇在鱼上，扣上干净的大盘保温。"
+        ]
+      },
+      {
+        "id": 19,
+        "section": "白灼虾",
+        "title": "先把姜盐水煮开",
+        "heat": "1800 W",
+        "time": "约 3～5 分钟",
+        "tip": [
+          "水要能浸没虾",
+          "如果锅太宽、水太浅，每次补 100 毫升水，留出防溢空间。等水重新滚开再下虾。"
+        ],
+        "text": [
+          "洗净的平底锅加清水 600 毫升、姜 3 片、盐半茶匙。盖上锅盖，设为 1800 W。",
+          "看见锅中央也连续翻滚，就揭盖，取出冷藏的白虾。"
+        ]
+      },
+      {
+        "id": 20,
+        "section": "白灼虾",
+        "title": "水开后放入带壳虾",
+        "heat": "1800 W",
+        "time": "约 30～60 秒",
+        "tip": [
+          "看水面决定何时调档",
+          "虾下锅后水会暂时停止翻滚。等锅中央也重新冒泡，再开始算后面的 2～3 分钟。"
+        ],
+        "text": [
+          "把 100 克带壳白虾贴近水面轻轻滑入。拨散成一层，整只浸在水里。",
+          "先维持 1800 W，水重新沸腾就调到 1200 W，开始计时。"
+        ]
+      },
+      {
+        "id": 21,
+        "section": "白灼虾",
+        "title": "把虾煮到肉心变白",
+        "heat": "1200 W",
+        "time": "约 2～3 分钟",
+        "tip": [
+          "别只看虾壳",
+          "虾熟透就关火，及时捞出。别一直泡在热水里，以免虾肉变硬。"
+        ],
+        "text": [
+          "保持水持续沸腾，煮 2 分钟后用干净夹子取出最大的一只，剥壳切开最厚处。",
+          "虾壳应变红，虾肉中心要白色、不透明且紧实。还发透就再煮 30 秒，重新检查。"
+        ],
+        "more": [
+          "食物安全中心 · 虾的熟度",
+          "https://www.cfs.gov.hk/sc_chi/multimedia/multimedia_pub/multimedia_pub_fse_201604.html"
+        ]
+      },
+      {
+        "id": 22,
+        "section": "白灼虾",
+        "title": "沥干白虾，擦干锅",
+        "heat": "关火",
+        "time": "约 1～2 分钟",
+        "tip": [
+          "接下来两道菜连着炒",
+          "把两份香芹和两堆蒜末分清楚。先炒不放辣椒的那份。"
+        ],
+        "text": [
+          "把虾沥干装盘，松松盖住保温。",
+          "倒掉煮虾水，待锅稍凉，洗净后把锅内外都擦干。"
+        ]
+      },
+      {
+        "id": 23,
+        "section": "清炒香芹",
+        "title": "先炒第一份蒜末",
+        "heat": "800 W",
+        "time": "约 15 秒",
+        "tip": [
+          "只要蒜香",
+          "别等蒜末变褐色。第二堆蒜末和小米辣留给肉丝。"
+        ],
+        "text": [
+          "锅里加 2 茶匙油，设为 800 W。放入第一堆蒜末，约 2 瓣。",
+          "用锅铲轻轻拨动，看到蒜末周围起小泡，闻到香味就下菜。"
+        ]
+      },
+      {
+        "id": 24,
+        "section": "清炒香芹",
+        "title": "快炒第一份香芹",
+        "heat": "1600 W",
+        "time": "约 2～3 分钟",
+        "tip": [
+          "让香芹保留脆感",
+          "锅底干了可加 1 汤匙清水。若 2 分钟后梗还很硬，每次多炒 30 秒再检查。"
+        ],
+        "text": [
+          "下第一份香芹，约 250 克，马上调到 1600 W。用锅铲从锅底向上翻。",
+          "炒到颜色变亮，夹起一根能稍微弯曲，咬开没有生涩味。"
+        ]
+      },
+      {
+        "id": 25,
+        "section": "清炒香芹",
+        "title": "加盐后马上盛出",
+        "heat": "1200 W",
+        "time": "约 20 秒",
+        "tip": [
+          "别把这盘菜焖黄",
+          "装盘后摊开，不盖严。现在取出冷藏的里脊肉丝和小碗肉丝汁。"
+        ],
+        "text": [
+          "降到 1200 W，撒 1/4 茶匙盐，翻到盐粒看不见就关火，装进干净的盘子。",
+          "把锅里剩下的菜汁倒掉，拨净蒜末。没有焦渣就不用洗锅。"
+        ]
+      },
+      {
+        "id": 26,
+        "section": "香芹炒肉丝",
+        "title": "拨散肉丝，热油",
+        "heat": "800 W",
+        "time": "约 20 秒",
+        "tip": [
+          "锅里还有余温",
+          "油已经能铺开就马上下肉。不要等油冒烟。"
+        ],
+        "text": [
+          "取出腌好的里脊肉丝 120 克，用生肉筷子拨散。",
+          "确认锅里没有积水，放 2 茶匙油。设为 800 W，轻晃锅，等油能流动铺开。"
+        ],
+        "more": [
+          "查看肉丝腌料",
+          11
+        ]
+      },
+      {
+        "id": 27,
+        "section": "香芹炒肉丝",
+        "title": "铺开肉丝翻炒",
+        "heat": "1200 W",
+        "time": "约 3～4 分钟",
+        "tip": [
+          "还要确认肉丝内部熟透",
+          "用过的生肉碗和筷子放到水槽边。另取干净的碗和餐具盛熟肉。"
+        ],
+        "text": [
+          "下肉丝后调到 1200 W，摊成一层。先等 20 秒，再用锅铲把肉丝拨散。",
+          "不断翻动，让肉丝各面都接触锅底，炒到表面全部变白。"
+        ]
+      },
+      {
+        "id": 28,
+        "section": "香芹炒肉丝",
+        "title": "检查肉丝再盛出",
+        "heat": "800 W",
+        "time": "75°C 至少 30 秒",
+        "tip": [
+          "肉丝太细不好测时",
+          "切开几条最粗的，里面要滚烫、没有生肉或血水，肉汁清澈。拿不准就继续炒。"
+        ],
+        "text": [
+          "调至 800 W，取最粗的一条，用清洁细探针从一端沿肉丝插到中心。达到 75°C 后保持至少 30 秒。",
+          "未达标就继续翻炒 30 秒再测。确认熟透，关火盛入干净小碗。"
+        ],
+        "more": [
+          "食物安全中心 · 烹煮及翻热",
+          "https://www.cfs.gov.hk/sc_chi/trade_zone/safe_kitchen/Cooking_and_reheating.html"
+        ]
+      },
+      {
+        "id": 29,
+        "section": "香芹炒肉丝",
+        "title": "炒香剩下的蒜末",
+        "heat": "800 W",
+        "time": "约 10～15 秒",
+        "tip": [
+          "想吃清淡些",
+          "直接省掉小米辣。下一步的碗汁已有咸味，不用再补盐。"
+        ],
+        "text": [
+          "锅里补 1 茶匙油，调至 800 W。放剩下的蒜末约 2 瓣，想吃微辣再加 2 圈小米辣。",
+          "用锅铲拨动，闻到蒜香就下第二份香芹。"
+        ]
+      },
+      {
+        "id": 30,
+        "section": "香芹炒肉丝",
+        "title": "炒第二份香芹",
+        "heat": "1600 W",
+        "time": "约 2 分钟",
+        "tip": [
+          "先把小碗汁搅匀",
+          "如果梗还硬，补 1 汤匙水再翻炒 30 秒。肉丝已熟，最后才放回。"
+        ],
+        "text": [
+          "倒入第二份香芹，约 250 克。调至 1600 W，边翻边把蒜末拌匀。",
+          "菜梗发亮，边缘略透、能稍稍压弯时，就可以把肉丝放回锅了。"
+        ]
+      },
+      {
+        "id": 31,
+        "section": "香芹炒肉丝",
+        "title": "肉丝回锅，倒入碗汁",
+        "heat": "1200 W",
+        "time": "约 30～60 秒",
+        "tip": [
+          "四道菜一起上桌",
+          "揭开鱼和虾的盖子，和两盘香芹一起吃。饭后再分草莓雪媚娘，每人约 70 克。"
+        ],
+        "text": [
+          "降到 1200 W，把熟肉丝倒回锅，沿锅边倒入搅好的小碗汁。",
+          "翻到碗汁冒泡、肉丝热透、芹菜表面裹上薄薄一层汁，关火装盘。"
+        ],
+        "more": [
+          "查看肉丝碗汁配比",
+          9
+        ]
+      },
+      {
+        "id": 32,
+        "section": "收尾和保存",
+        "title": "分装没吃完的菜",
+        "heat": "关火后",
+        "time": "2 小时内冷藏",
+        "tip": [
+          "冷藏室不高于 4°C",
+          "生熟分开放。剩菜尽量下一餐吃完，冷藏超过 3 天就丢弃。雪媚娘按包装要求保存。"
+        ],
+        "text": [
+          "确认电磁炉已关。需要留到下顿的鱼、虾和炒菜分开装入干净浅盒。",
+          "从每道菜出锅时开始算，尽快放进冰箱，别等到完全凉透。"
+        ],
+        "more": [
+          "食物安全中心 · 处理剩余食物",
+          "https://www.cfs.gov.hk/sc_chi/consumer_zone/safefood_all/five_keys_apply_leftovers.html"
+        ]
+      },
+      {
+        "id": 33,
+        "section": "收尾和保存",
+        "title": "一次只热一份",
+        "heat": "1000 W",
+        "time": "75°C 至少 30 秒",
+        "tip": [
+          "每份只复热一次",
+          "汤汁要重新煮沸。复热后趁热吃，别再放回冰箱。"
+        ],
+        "text": [
+          "把要吃的一份放入锅里。汁少就加 1 汤匙水，盖好，以 1000 W 加热 2 分钟后检查。",
+          "将食物翻动或淋上滚热汤汁。中心达到 75°C 后保持至少 30 秒，没达到就继续加热再测。"
+        ],
+        "more": [
+          "食物安全中心 · 烹煮及翻热",
+          "https://www.cfs.gov.hk/sc_chi/trade_zone/safe_kitchen/Cooking_and_reheating.html"
+        ]
+      }
+    ]
+  },
   {
     "id": "2026-12-19-dinner",
     "date": "2026-12-19",
@@ -754,7 +1436,29 @@ function picture(type){
  const oval=(x,y,rx,ry,c,a=0)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+c+'" transform="rotate('+a+' '+x+' '+y+')"/>';
  const rings=seq(13).map(j=>oval(33+(j*23)%56,27+(j*17)%30,3.6,1.9,j%3===0?'#256338':'#649744',30*j)+oval(34+(j*23)%56,27+(j*17)%30,1.5,.8,'#ced984',30*j)).join('');
  let content=oval(62,69,45,11,'#e7e2ce')+oval(60,48,53,30,'#397362')+oval(60,44,54,30,'#f7f0d3')+oval(60,43,51,27,'#b2c4ae')+oval(60,44,48,25,'#fffcec');
- if(type==='stew'){
+ if(type==='bass'){
+  content+=oval(60,45,45,21,'#a55424')+oval(60,44,43,17,'#cb7937');
+  content+='<g transform="rotate(-10 60 45)"><path fill="#436364" d="M83 43L111 28L105 43L111 57ZM39 33L49 20L75 32M54 54L74 64L74 52"/><path d="M10 43Q38 8 95 42Q48 76 10 43" fill="#496b6a"/><path fill="#99aaa0" d="M11 44Q37 25 93 42Q48 74 11 44"/><path fill="#f5e0b6" d="M12 45Q58 53 93 42Q48 74 12 45"/><path fill="none" stroke="#48625b" stroke-width="2" d="M31 32Q43 46 31 54M13 45L20 46"/>';
+  content+=oval(24,40,4.5,4.5,'#ffefd4')+oval(24,40,2.5,2.5,'#203e35');
+  for(let j=0;j<3;j++)content+='<path d="M'+(41+j*13)+' 36l8 12" stroke="#fff6da" stroke-width="3" stroke-linecap="round"/>';
+  content+='</g><path d="M35 40L73 28M38 46L81 53M63 26L49 55" stroke="#f6ce61" stroke-width="3.3" stroke-linecap="round"/><path d="M41 49Q56 29 83 32M50 25Q66 50 80 43M32 51L64 39" stroke="#3e8539" stroke-width="3.4" stroke-linecap="round" fill="none"/>';
+ }else if(type==='shrimp'){
+  for(const [x,y,a] of [[37,36,90],[64,30,126],[86,45,194],[49,52,-45],[69,54,16]]){
+   content+='<g transform="translate('+x+' '+y+') rotate('+a+')"><path d="M-7 11C-29-7 9-27 14-5Q17 7 5 9" stroke="#ba461f" fill="none" stroke-width="10" stroke-linecap="round"/><path d="M-8 10C-27-7 9-25 13-5Q15 5 5 8" stroke="#f57738" fill="none" stroke-width="8" stroke-linecap="round"/><path d="M-4 6L-9 21L-13 13L-21 13L-12 6Z" fill="#e35527"/><path d="M0 6L10 3L13 10L-8 12Z" fill="#ed6b2b"/><path d="M-17 3L-9 1M-14-8L-8-2M-6-16L-3-8M5-16L3-9M14-10L8-6" fill="none" stroke="#ffc589" stroke-width="2.2"/><circle cx="4" cy="8" r="1.6" fill="#482518"/></g>';
+  }
+ }else if(type==='celery'||type==='strips'){
+  const stalk=(x,y,angle,c,shine,len)=>'<g transform="translate('+x+' '+y+') rotate('+angle+')"><rect x="'+(-len/2)+'" y="-3" width="'+len+'" height="6" rx="2" fill="'+c+'"/><path d="M'+(2-len/2)+' -1h'+(len-5)+'" stroke="'+shine+'" stroke-width="1.5" stroke-linecap="round"/></g>';
+  for(let j=0;j<29;j++){
+   const meat=type==='strips'&&j%3===1;
+   content+=stalk(35+(j*19)%50,28+(j*13)%32,(j*71)%86-43,meat?'#b95d2e':j%2?'#5d9634':'#8ab23b',meat?'#fcb87d':'#c4d859',22+j%13);
+  }
+  for(let j=0;j<7;j++)content+=oval(32+(j*17)%55,27+(j*13)%33,3.5,1.8,type==='strips'&&j%3===0?'#ce4320':'#f6e4ac',j*43);
+ }else if(type==='dessert'){
+  for(const [x,y] of [[46,33],[76,40],[53,53]]){
+   content+=oval(x,y+3,20,15,'#e79e98')+oval(x,y,20,15,'#fbd4ce')+oval(x-3,y-4,15,10,'#fff0e7');
+  }
+  content+='<path d="M47 51Q52 44 59 51Q63 56 53 61Q45 56 47 51Z" fill="#cb4943"/><path d="M48 45L53 49L59 45" stroke="#488548" stroke-width="3" fill="none"/>';
+ }else if(type==='stew'){
   content=oval(60,73,46,10,'#ebe4cf')+'<rect x="0" y="39" width="120" height="12" rx="5" fill="#214c42"/><path d="M7 40Q10 79 60 79T113 40" fill="#203f37"/><path d="M13 52Q47 80 107 54Q84 84 37 73" fill="#376754"/>'+oval(60,40,54,28,'#527d6d')+oval(60,39,49,24,'#173e32')+oval(60,39,46,22,'#ad4920');
   for(let j=0;j<13;j++){
    const x=31+(17*j)%56,y=23+Math.floor(j/4)*8;
@@ -806,14 +1510,15 @@ const pretty=d=>new Date(d+'T12:00:00').toLocaleDateString('zh-CN',{year:'numeri
 const href=(path='',menu=m)=>'#m/'+menu.id+(path?'/'+path:'');
 const navLink=(link,txt,ic)=>'<a class="iconlink" href="'+link+'">'+icon(ic)+txt+'</a>';
 const nextButton=(link,title)=>'<a class="cta" href="'+link+'">'+title+icon('next')+'</a>';
-const orderTitle=(meal)=>meal.dishes.map(d=>d.name).join('、');
+const orderTitle=meal=>meal.dishes.concat(meal.dessert||[]).map(d=>d.name).join('、');
 function mealHome(){
  const st=read(m.id+':step',0),pending=m.steps.find(t=>t.id===st&&st>m.prep&&st<=m.finish);
  const tools=[['shop','购物清单','shop'],['list','顺序与功率','plan'],['sauce','调味汁','sauces'],['save','剩菜保存',m.store]];
  return `<section class="hero"><div class="kicker">${pretty(m.date)}</div><h1>${m.title}</h1>${stillLife}
  <div class="flex"><span class="tag">${icon('time')}${m.time}</span><span class="tag">${icon('pan')}${m.pan}</span><span class="tag">${icon('chili')}${m.flavor}</span></div></section>
- <div class="home"><section class="sheet dishes"><div class="row"><h2>这顿吃什么</h2><span>${m.summary}</span></div>
- ${m.dishes.map(d=>`<a class="dish" href="${href(d.start)}">${picture(d.art)}<div><strong>${d.name}</strong><span>${d.detail}</span></div>${arrow}</a>`).join('')}</section>
+ <div class="home"><section class="sheet dishes${m.dessert?' with-dessert':''}"><div class="row"><h2>这顿吃什么</h2><span>${m.summary}</span></div>
+ ${m.dishes.map(d=>`<a class="dish" href="${href(d.start)}">${picture(d.art)}<div><strong>${d.name}</strong><span>${d.detail}</span></div>${arrow}</a>`).join('')}
+ ${m.dessert?`<div class="after-meal">${picture('dessert')}<div><strong>${m.dessert.name}</strong><span>${m.dessert.detail}</span></div></div>`:''}</section>
  <section class="sheet tools">${tools.filter(t=>t[2]&&(t[2]!=='sauces'||m.sauces.length)).map(([ic,t,path])=>`<a class="tool" href="${href(path)}">${icon(ic)}${t}${arrow}</a>`).join('')}
  <div class="main-cta">${nextButton(href(pending?st:m.prep),pending?'<span>继续做饭<small>'+pending.title+'</small></span>':'从备菜开始')}</div>
  <button class="mark" data-act="finish">${icon('done')}做完了，记一笔</button>
@@ -856,7 +1561,7 @@ function step(t,via){
  if(!via&&t.id<=m.finish)write(m.id+':step',t.id);
  const watts=/\d\s*W/.test(t.heat);
  const dish=m.dishes.find(d=>d.name===t.section);
- const style=dish?.art==='stew'?'--accent:#a1401e;--light:#f9e6d7':dish?.art==='pork'?'--accent:#81501f;--light:#f6e9cc':'';
+ const style=dish?.art==='bass'?'--accent:#1a5661;--light:#dfedef':['stew','shrimp'].includes(dish?.art)?'--accent:#a1401e;--light:#f9e6d7':['pork','strips'].includes(dish?.art)?'--accent:#81501f;--light:#f6e9cc':'';
  let extra='';
  if(t.more){
   const [txt,d]=t.more;
