@@ -105,6 +105,59 @@ h2{font-size:20px}.sheet .row>span{font-size:14px}.dishes .row{padding-bottom:6p
  .with-dessert .dish>svg:first-child{width:20%}
  .with-dessert .dish span{font-size:13px}
 }
+/* Keep the pager outside the scrolling instructions and above floating browser bars. */
+.step-body{display:contents}
+@media(max-width:800px){
+ body:has(.step) .head{height:48px}
+ body:has(.step) .brand{font-size:21px}
+ body:has(.step) .brand svg{width:31px}
+ .step{
+  --bar-gap:max(96px,calc(var(--safe) + 12px));
+  height:calc(100vh - 49px - env(safe-area-inset-top,0px));
+  height:calc(100dvh - 49px - env(safe-area-inset-top,0px));
+  min-height:0;padding:0 0 var(--bar-gap)
+ }
+ .step-body{
+  display:block;min-height:0;overflow-y:auto;overscroll-behavior-y:contain;
+  margin-inline:-7px;padding:10px 7px 3px;
+  background:linear-gradient(#faf8ef 50%,transparent) top/100% 24px no-repeat local,
+             linear-gradient(transparent,#faf8ef 50%) bottom/100% 24px no-repeat local,
+             linear-gradient(#184e391c,transparent) top/100% 10px no-repeat scroll,
+             linear-gradient(transparent,#184e391c) bottom/100% 10px no-repeat scroll
+ }
+ .step .row{font-size:16px}
+ .step .progress{margin:7px 0 11px}
+ .step h1{font-size:clamp(27px,7.55vw,34px);margin-bottom:10px}
+ .step .duo{padding:10px 0;border-radius:13px}
+ .step .method{margin-top:12px}
+ .step .method p{font-size:clamp(21px,5.9vw,25px);line-height:1.46}
+ .step .method p+p{margin-top:9px}
+ .step .method .line{font-size:21px;padding:7px 0}
+ .step .hint{font-size:clamp(18px,4.8vw,20px);line-height:1.42;padding:10px 13px;margin-top:12px}
+ .step .hint strong{margin-bottom:2px}
+ .step .more{width:fit-content;margin-top:3px;min-height:44px}
+ .step .step-end{flex:none;padding:9px 0 0}
+ .step .pre{font-size:15px;gap:8px;margin-bottom:7px}
+ .step .pre b{font-size:17px}
+ .step .stepnav>*{min-height:54px;padding:8px 10px}
+}
+@media(max-width:800px) and (max-height:720px){
+ .step-body{padding-top:6px}
+ .step .progress{margin:5px 0 7px}
+ .step h1{font-size:27px;margin-bottom:7px}
+ .step .duo{padding:7px 0}
+ .step .method p{font-size:21px;line-height:1.4}
+ .step .method,.step .hint{margin-top:8px}
+ .step .hint{font-size:18px;padding:8px 11px}
+ .step .stepnav>*{min-height:49px}
+}
+@media(max-width:800px) and (max-height:490px){
+ .step{--bar-gap:max(54px,calc(var(--safe) + 10px))}
+ .step .pre{display:none}
+}
+@media(max-width:800px) and (display-mode:standalone){
+ .step{--bar-gap:calc(12px + var(--safe))}
+}
 </style>
 </head>
 <body>
@@ -2018,12 +2071,12 @@ function step(t,via){
  }
  const preview=via?'回到'+m.steps.find(k=>k.id===via).title:isEnd?'一起上桌，趁热吃':next?next.title:'返回这餐菜单';
  const btn=via?nextButton(href(via),'回到下锅步骤'):isEnd?'<button class="cta" data-act="finish">做完了，记一笔</button>':nextButton(href(next?.id),next?'下一步':'返回菜单');
- return `<article class="step" style="${style}"><div class="row"><span>${t.section}</span><span>${pos+1} / ${group.length}</span></div><div class="progress">${group.map((s,j)=>'<i class="'+(j<=pos?'passed':'')+'"></i>').join('')}</div>
+ return `<article class="step" style="${style}"><div class="step-body"><div class="row"><span>${t.section}</span><span>${pos+1} / ${group.length}</span></div><div class="progress">${group.map((s,j)=>'<i class="'+(j<=pos?'passed':'')+'"></i>').join('')}</div>
  <h1>${t.title}</h1><div class="duo${watts&&t.heat.length>8?' widePower':''}"><span class="${watts?'watts':''}">${watts?icon('watt'):''}${t.heat}</span><span>${/分|秒/.test(t.time)&&!t.time.includes('°')?icon('time'):''}${t.time}</span></div>
  <div class="method">${t.rows?rows(t):t.text.map(p=>'<p>'+measures(p)+'</p>').join('')}</div>
  <aside class="hint"><strong>${t.tip[0]}</strong>${measures(t.tip[1])}</aside>${extra}
  ${isEnd&&m.store?'<a class="more" href="'+href(m.store)+'">'+icon('save')+'剩菜怎么放'+arrow+'</a>':''}
- <div class="step-end"><div class="pre">${isEnd?'现在':'接下来'}<b>${preview}</b></div><div class="stepnav">
+ </div><div class="step-end"><div class="pre">${isEnd?'现在':'接下来'}<b>${preview}</b></div><div class="stepnav">
  <a class="aux" href="${href(prev?.id)}">${prev?'上一步':'返回菜单'}</a>${btn}</div></div></article>`
 }
 function menuList(q=''){
